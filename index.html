@@ -281,7 +281,7 @@ main{margin:0 auto}
 .gi{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;padding:0;cursor:zoom-in;text-align:left;color:inherit;font:inherit;display:grid}
 .gi:hover{border-color:var(--gold)}
 .gi img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:#111}
-.gal.wide .gi img{aspect-ratio:auto;object-fit:contain}
+.gal.wide .gi img{aspect-ratio:auto;object-fit:contain;max-height:380px}
 .gal.sq .gi img{aspect-ratio:1}
 .gi span{padding:8px 10px;display:grid;gap:2px;font-size:14px}
 .gi .id{font-size:12px}
@@ -554,7 +554,22 @@ $('vers').innerHTML=VER.map(([v,s,n])=>`<tr><td data-l="Версия"><span clas
 const sil='<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="34" r="18" fill="currentColor"/><path d="M14 100c2-26 18-40 36-40s34 14 36 40z" fill="currentColor"/></svg>';
 // [id, име, вид, архетип, визия, глас, пакет, акцент, сцени, бележка, аватар]
 const DRV='https://drive.google.com/file/d/';
-const DOS={'ABS-HF-02':{
+const DOS={
+'ABS-HF-01':{dir:'HF-01',name:'Калоян',en:'Kaloyan · Tsar of the Bulgarians',tag:'The Reluctant Voice of Reason',
+ lock:'Integration Pack v1.0 · 9 одобрени оригинала · 5.12.2026',
+ profile:['Авторитетен, прагматичен, скептичен. Играе сериозно в абсурдни ситуации. Умерена гротеска, никога карикатура. Суха ситуационна комедия, а не подигравка с владетеля.','P01 фиксира лицето: тъмна вълниста коса, леко прошарена брада, изразителни вежди, скептичен поглед, естествена текстура на кожата. Без фиксирана историческа възраст или ръст от генерираните изображения.'],
+ notes:[['Не е в С1','Ездачите на хълма (сц. 20) → появата му е в С2.'],['Конят','M02 има бяла звезда на челото и различна сбруя от M01. И двата са одобрени, но за кадри, които трябва да съвпадат, се избира един. Отворено решение.'],['Хералдика','Лъвът по P01/P02 е заменен от N01 v1.1 и не е за продукция. Кръстът с ключовете е проектна реконструкция, не исторически флаг.']],
+ groups:[['Идентичност','wide',[['P01','Identity Lock','v1.0','Водещо за лицето.'],['P02','Expression Lock','v1.1','Осем изражения; v1.1 коригира зениците.']]],
+  ['Облекло','wide',[['N01','Царско облекло','v1.1','Водещо за регалиите.'],['F01','Цял ръст','v1.0','Силует.'],['C01','Походно облекло','v1.0','Без корона и скиптър.'],['B01','Бойно облекло','v1.0','Шлем, ризница, ламеларна защита.']]],
+  ['На кон','',[['M01','Портрет на кон','v1.0',''],['M02','На кон, цял ръст','v1.0','Бяла звезда на челото на коня.']]],
+  ['Сцена','wide',[['T01','Обявяването на войната','v1.0','Измислен военен съвет край Одрин, пролетта на 1205.']]]],
+ exNote:'P02 v1.1 — осем изражения на един лист: подозрение, пренебрежение, изненада, гняв, размисъл, ирония, умора от абсурда, триумф.',
+ scene:{t:'T01 — The Declaration of War',d:'Писарят чете безкрайно официално обявяване на войната; Калоян реагира с уморен скептицизъм. Шегата е бюрокрацията срещу военния прагматизъм.',lines:[['Clerk','To His Imperial Majesty Baldwin, by the grace of God…'],['Kaloyan','I know him.'],['Clerk','Next, the grounds for commencing hostilities.'],['Kaloyan','They attacked us.'],['Clerk','Indeed. That is point twenty-seven.'],['Kaloyan','And the previous twenty-six?'],['Clerk','The preamble, Your Majesty.'],['Kaloyan','Where are the Cumans?'],['Commander','Awaiting your orders since morning.'],['Kaloyan','Can they read, at least?'],['Commander','Not all of them, Your Majesty.'],['Kaloyan','Excellent. Send them.']],n:'Работна английска адаптация на българския диалог; не е исторически цитат.'},
+ scenes:'— (С2 нататък)',
+ hist:['P01 v1.0, N01 v1.1, F01, C01, B01, M01, M02, T01 v1.0 — одобрени от създателя.','P02 v1.0 е заменен от v1.1 (корекция на зениците).','По-ранните опити за R01, генерирани с AI, са отхвърлени.','R01 v1.0 — сглобен само от одобрени оригинали, чака одобрение (DRAFT).'],
+ date:'5.12.2026',
+ docs:[['Character Bible','1_w1icfylm1xwYuVGw4GQwkydTUxG1eEC'],['Character Manifest (SHA-256)','1i_YeN2JYxS37kmphdgD3ScUQ2PTRg8yj'],['Approval Log','18OMEjgsbiptqpiCdYjarx1e-dQW9669I'],['R01 v1.0 DRAFT (17 MB)','1978J5eW_C_13mNq9fY1jZin2ssKv42wC']]},
+'ABS-HF-02':{dir:'HF-02',
  name:'Балдуин Фландърски',en:'Baldwin of Flanders · Latin Emperor',tag:'The Unshakeable Imperial Ego',
  lock:'Character Card & Comedy Character Profile v1.0 · LOCKED · 6.12.2026',
  profile:['Около 33 г. Variant C: светлоруса до тъмноруса вълниста коса, сини очи, гладко избръснат, западноаристократичен. Измислен кастинг, не исторически портрет.','Интелигентен, помпозен, театрален, самовлюбен. Хуморът идва от сблъсъка между егото и действителността. Не е клоун, страхливец или идиот. Играе всичко сериозно и никога доброволно не се разделя с представата за собственото си величие.'],
@@ -571,12 +586,64 @@ const DOS={'ABS-HF-02':{
   ['На кон','',[['M01','Портрет на кон','v1.3','Бяло-сив кон, без покривало.'],['M02','В атака на кон','v1.3','Приета разлика в украсата на шлема.']]],
   ['Пленът','',[['CAP-F01','Облекло в плен','v1.0','Дрипи, сандали, окови. Без регалии.']]],
   ['Справочни листове','wide',[['E01','Снаряжение и хералдика','v1.1','Черен лъв на старо злато. Червеният кръст не означава членство в орден.'],['PER','Performance Sheet','v1.2','PER-01 е само текстов; PER-06 добавен при заключването на профила.'],['CAP','Пленът · разказни кадри','v1.8','Затворът и сюжетите са художествена измислица.']]]],
- exps:[['EXP-01','Imperial Neutral'],['EXP-02','Smug Confidence'],['EXP-03','Noble Offence'],['EXP-04','Concealed Panic'],['EXP-05','Pompous Certainty'],['EXP-06','Awkward Realisation'],['EXP-07','Forced Composure'],['EXP-08','Unjustified Triumph']],
- pers:[['PER-01','Imperial Stride','EXP-01/02'],['PER-02','Grand Proclamation','EXP-05/08'],['PER-03','Dignified Dismissal','EXP-03/07'],['PER-04','Imperial Adjustment','EXP-07/02'],['PER-05','Composure in Chaos','EXP-04/06/07/08'],['PER-06','Imperial Schemer','EXP-02/05/08']],
+ exps:{t:'Expression Lock v1.1',v:'v1.1',src:'изрязано от P01 без промяна',items:[['EXP-01','Imperial Neutral'],['EXP-02','Smug Confidence'],['EXP-03','Noble Offence'],['EXP-04','Concealed Panic'],['EXP-05','Pompous Certainty'],['EXP-06','Awkward Realisation'],['EXP-07','Forced Composure'],['EXP-08','Unjustified Triumph']]},
+ pers:{t:'Performance Lock v1.2',items:[['PER-01','Imperial Stride','EXP-01/02'],['PER-02','Grand Proclamation','EXP-05/08'],['PER-03','Dignified Dismissal','EXP-03/07'],['PER-04','Imperial Adjustment','EXP-07/02'],['PER-05','Composure in Chaos','EXP-04/06/07/08'],['PER-06','Imperial Schemer','EXP-02/05/08']]},
  scenes:'5, 12, 17, 18',
  hist:['I01 v1.0 Variant C одобрен (десният панел).','P01 v1.1 одобрен; 8 изрязани изражения без загуба.','N01 v1.3 и F01 v1.3 — приглушени, без знамена; заменят по-ранните версии.','N02 v1.3 и C01 v1.0 одобрени.','B01/B02/E01 v1.1 приглушени заменят първите одобрения v1.0.','M01 v1.3 заменя церемониалните варианти; M02 v1.3 одобрен с разлика в шлема.','PER v1.2; PER-06 добавен при заключването на профила.','CAP v1.8 и CAP-F01 v1.0 одобрени.','R01 v1.1 Master Reference Sheet одобрен.','Character Card & Profile v1.0 заключен. Видеовалидацията — в реалната продукция.'],
- docs:[['Character Card & Profile v1.0','1GS_urNdWwwvl8-eOGpTKoE9AHy_rvDN6'],['Asset Manifest (SHA-256)','1X_Igl44dc-wx8bDN7RmpFHgsq7r3pwo_'],['Revision History','1jgph-LwOsAHkd0LmoAAe6eFFaCQqALBS'],['Visual Historical Audit v1.0','1FBr_ixyQHyvfZWOeXnXMvoFbfl2LRRxs'],['I2V Prompt Library v1.0','1Qcttm5cOZoDlLLkTYaWc7nKGFKiYNAIj'],['R01 Master Reference Sheet v1.1 (11 MB)','1GPk3D2dmD7lgD5t15UHphR8ZUsrZh9yq']],
- dir:'HF-02',date:'6.12.2026'}};
+ date:'6.12.2026',
+ docs:[['Character Card & Profile v1.0','1GS_urNdWwwvl8-eOGpTKoE9AHy_rvDN6'],['Asset Manifest (SHA-256)','1X_Igl44dc-wx8bDN7RmpFHgsq7r3pwo_'],['Revision History','1jgph-LwOsAHkd0LmoAAe6eFFaCQqALBS'],['Visual Historical Audit v1.0','1FBr_ixyQHyvfZWOeXnXMvoFbfl2LRRxs'],['I2V Prompt Library v1.0','1Qcttm5cOZoDlLLkTYaWc7nKGFKiYNAIj'],['R01 Master Reference Sheet v1.1 (11 MB)','1GPk3D2dmD7lgD5t15UHphR8ZUsrZh9yq']]},
+'ABS-UC-01':{dir:'UC-01',name:'Пазарната жена',en:'The Market Woman',tag:'The Unimpressed Observer',
+ lock:'Integration Pack v1.0 · VISUAL APPROVED · VIDEO QA PENDING · 6.12.2026',
+ profile:['Наблюдателна, практична, самоуверена; суха ирония с топлота. Не играе за камерата и не обяснява шегите си. Абсурдът се играе сериозно: комедията идва от достойнството ѝ в обикновени ситуации и от контраста с търговеца.','Младо лице с характерни скули, ясна челюст, леко вирната брадичка, кафяви очи, силни тъмни вежди и тъмнокафяви къдрици. Кремав орнаментиран воал, бордо дреха със златиста орнаментика, четирилистни обеци. Заможна гражданка — купувачка, не продавачка.'],
+ notes:[['I02','Допълнителен одобрен портрет. Не замества I01 като Identity Lock.'],['Изражения','Одобреният SET 2 има свои надписи; съответствието с осемте концептуални цели е само предложение.'],['Костюм','Историческата правдоподобност не е одитирана отделно.']],
+ groups:[['Идентичност','wide',[['I01','Identity Lock','v1.0','Единственият главен Identity Lock.'],['I02','Допълнителен портрет · Unimpressed','v1.0','Одобрен като допълнение.']]],
+  ['Облекло','',[['F01','Цял ръст · Tone Down','v1.0','Определя силуета и обувките.']]],
+  ['Справочни листове','wide',[['EXP','Expression Lock · SET 2','v1.0','Източник на осемте изражения.'],['PER','Performance Lock','v1.0','Статични референции, не доказателство за движение.']]]],
+ exps:{t:'Expression Lock · SET 2',v:'v1.0',src:'изрязано от EXP без промяна',items:[['EXP-S2-01','Neutral'],['EXP-S2-02','Suspicious'],['EXP-S2-03','Disapproving'],['EXP-S2-04','Amused'],['EXP-S2-05','Wry Smile'],['EXP-S2-06','Surprised'],['EXP-S2-07','Exasperated'],['EXP-S2-08','Resigned']]},
+ pershots:{t:'Performance Lock',items:[['PER-01','Walking Calmly Through the Crowd'],['PER-02','Examining Merchandise'],['PER-03','Side-Eye While Walking'],['PER-04','Walking Away During a Speech'],['PER-05','Elegantly Avoiding Chaos']]},
+ scenes:'2, 8, 16, 16А',
+ hist:['I01, EXP (SET 2), F01, PER v1.0 — одобрени и заключени.','I02 v1.0 — одобрен допълнителен портрет.','Изрязаните изражения и пози са производни, без генерация.','Импортът в Master Atlas е отбелязан като предстоящ в пакета.'],
+ date:'6.12.2026',
+ docs:[['Manifest (SHA-256)','1HasFjY952BlOXU4HtiyuOqwOkVc3dmln'],['Master Handoff','1rV9pflQcDKuxRrtEYIgA-S9Fr5hnF07F']]},
+'ABS-UC-02':{dir:'UC-02',name:'Зеленчукопродавачът',en:'The Vegetable Merchant',tag:'The Entrepreneur of Nonsense',
+ lock:'Character Profile v1.0 · Visual & Acting Identity LOCKED · 9–10.12.2026',
+ profile:['Предприемчив, бърз, наблюдателен, интелигентен, приказлив при търговски интерес. Дребни хитрини без злонамереност. Прикрива неудобството със заетост, а човешката си топлота — с търговска логика. Пестелив до скъперничество за собствените си дрехи; инвестира в бизнеса. Не е бедняк, глупак или карикатурен мошеник.','Работна възраст 42–45. Набит и подвижен, отстъпваща къдрава тъмна коса, гъста прошарена брада, изразителни вежди. Не се преработва.'],
+ voice:'Английски оригинал с естествен Derry акцент: бърз, мелодичен, гъвкав; комедийни паузи, превключва от ентусиазъм към сметка. Кратък естествен български само при одобрения метакомедиен мотив. Без имитация на конкретен актьор. Гласовият кастинг предстои.',
+ body:'Движи кошница с няколко пръста, когато му е неудобно. Прекъсва разговор, щом се появи търговска възможност. Без постоянна усмивка, без театрално преиграване, без безтегловен реквизит. Разпознаваем силует и тихи сериозни моменти.',
+ notes:[['Връзки','Пазарната жена вижда през хитрините му — дългогодишно познанство, без наложен романс. С Дандоло споделят търговската логика въпреки езика. Старицата има гледна точка, която той не разбира съвсем.'],['Сюжетни функции','Зелевият индекс · ключовете на Одрин като тежест · търговският тунел · дългът на Дандоло (шест сребърника) · камерата като клиент.'],['Морковите','Оранжевите моркови в W01 не са историческа референция.']],
+ groups:[['Идентичност','wide',[['P01','Identity Lock','v1.0','Водещ лицев референс (Кандидат 02).']]],
+  ['Облекло и силует','',[['F01','Цял ръст','v1.0','Пропорции на тялото.']]],
+  ['Справочни листове','wide',[['N01','Всекидневно облекло','v1.0','Ленена туника, раиран вълнен елек с кръпки, престилка, колан и кесия.'],['W01','Трите кошници','v1.0','Емблематичната конфигурация: една на гърба, две в ръцете.'],['P02','Expression Sheet','v1.0','12 изражения.'],['P03','Performance Sheet','v1.0','Одобрено е само поведението на търговеца; другите персонажи са илюстративни.']]]],
+ exNote:'P02 — 12 изражения: въодушевление от нова възможност, пресметлив поглед, престорено възмущение, подозрение, принудителна невинност, разочарование от лоша сделка, прикрита паника, самодоволство, внезапно осъзнаване, престорена обида, неподправена радост, неохотна човечност.',
+ pers:{t:'Performance Lock · P03',items:[['01','Привлича клиенти',''],['02','Убеждава и договаря',''],['03','Пресмята наум',''],['04','Представя стоката',''],['05','В движение на пазара',''],['06','Разпространява новини',''],['07','Престорена невинност',''],['08','Неуспешна сделка',''],['09','Нова възможност',''],['10','Към камерата като към клиент','']]},
+ scenes:'2, 8, 11, 13, 14, 16, 16А, 17, 18',
+ hist:['Кастинг: от трима кандидати е избран Кандидат 02.','P01 Identity Lock, P02, P03, N01, F01, W01 v1.0 — одобрени.','NF — тест за последователност, не каноничен.','R01 Final Character Card — сглобен от одобрените оригинали; подредбата чака преглед.','10.12 — визуалната и актьорската идентичност са заключени. R01 и импортът в атласа предстоят.'],
+ date:'9.12.2026',
+ docs:[['Character Profile BG/EN','1mSFz-WkItF29dX6956n0oz6BZ32bb5bV'],['Manifest (SHA-256)','18n-OIja89BgOeDKd8OsV-gyCHy8E60d6'],['Atlas Handoff','1kGNgRzuQEIQXSJF53MsmG_7xNZl9Qot2'],['R01 Final Character Card (8 MB)','1YDhvIWfnlY3RIxkmTEyGFXdftWyE8swY']]}};
+const lb=$('lb');
+const openLb=(src,cap)=>{$('lbi').src=src;$('lbc').textContent=cap;try{lb.showModal()}catch(_){lb.setAttribute('open','')}};
+$('lbx').onclick=()=>lb.close();lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+document.addEventListener('click',e=>{const g=e.target.closest('[data-lb]');if(g)openLb(g.dataset.lb,g.dataset.cap||'')});
+const H4=t=>`<h4 style="font-size:20px;margin:16px 0 8px">${esc(t)}</h4>`;
+const drawDos=id=>{const d=DOS[id];const c=CH.find(x=>x[0]===id);const P=`dossier/${d.dir}/`;
+ const gi=(code,t,v,n,cls,full)=>`<button type="button" class="gi" data-lb="${P}${code}.webp" data-cap="${esc(id+'-'+code+' · '+t+(v?' · '+v:'')+(n?' — '+n:''))}"><img src="${P}${code}${full?'':'_t'}.webp" alt="${esc(t)}" loading="lazy"><span><span class="id">${esc(code)}${v?' · '+esc(v):''}</span><b>${esc(t)}</b></span></button>`;
+ const nav=[['d-prof','Профил'],['d-vis','Визия'],d.exps?['d-exp','Изражения']:null,(d.body||d.pers||d.pershots||d.scene)?['d-play','Игра и глас']:null,['d-hist','История'],['d-docs','Документи']].filter(Boolean);
+ const right=d.meters?`<div class="card"><div class="meters">${d.meters.map(([n,v])=>`<div class="meter"><span>${esc(n)}</span><span class="id">${v}/10</span><i><b style="width:${v*10}%"></b></i></div>`).join('')}</div><p class="src" style="margin:12px 0 0">${esc(d.meterNote)}</p></div>`:(d.notes?`<div class="card"><dl class="kv">${d.notes.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl></div>`:'');
+ let play='';
+ if(d.body||d.voice||d.beat){play+=`<div class="card">${d.body?H4('Тяло').replace('16px','0')+`<p style="margin:0">${esc(d.body)}</p>`:''}${d.voice?H4('Глас')+`<p style="margin:0">${esc(d.voice)}</p>`:''}${d.beat?H4('Комедийният ритъм')+`<div class="beat">${d.beat.map(b=>`<b>${b}</b>`).join('→')}</div>`:''}</div>`}
+ if(d.pers||d.contexts){play+=`<div class="card">${d.pers?H4(d.pers.t).replace('16px','0')+`<ul class="list">${d.pers.items.map(([a,b,c2])=>`<li><span class="id">${a}</span><span>${esc(b)}${c2?` <span class="src">· ${c2}</span>`:''}</span></li>`).join('')}</ul>`:''}${d.contexts?H4('По ситуации')+`<dl class="kv">${d.contexts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`:''}</div>`}
+ if(d.scene){play+=`<div class="card" style="grid-column:1/-1">${H4(d.scene.t).replace('16px','0')}<p style="margin:0 0 12px">${esc(d.scene.d)}</p><dl class="kv" style="font-family:'PT Mono',monospace;font-size:14px">${d.scene.lines.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl><p class="src" style="margin:10px 0 0">${esc(d.scene.n)}</p></div>`}
+ const pershots=d.pershots?`<h4 style="font-size:20px;margin:18px 0 10px">${esc(d.pershots.t)}</h4><div class="gal sq">${d.pershots.items.map(([c2,t])=>gi(c2,t,'v1.0','изрязано от PER без промяна','sq',true)).join('')}</div>`:'';
+ $('dos').innerHTML=`<a class="dos-back" href="#atlas">← Атлас на персонажите</a>
+ <div class="dos-hero"><img src="avatars/${id}.webp" alt=""><div><span class="id">${esc(id)} · досие</span><h2>${esc(d.name)}</h2><p class="tag">${esc(d.tag)} · ${esc(d.en)}</p><div class="chips">${st(c[4]).replace('Заключено','Визия: заключено')} ${c[5]==='—'?'':st(c[5]).replace('Предстои','Глас: предстои')} ${st(c[6])}</div><p class="src" style="margin:10px 0 0">${esc(d.lock)}</p></div></div>
+ <nav class="dos-nav" aria-label="Раздели на досието">${nav.map(([h,t])=>`<a href="#${h}">${t}</a>`).join('')}</nav>
+ <section class="dos-sec" id="d-prof"><h3>Профил</h3><div class="cols"><div class="card">${d.profile.map(p=>`<p style="margin:0 0 10px">${esc(p)}</p>`).join('')}<dl class="kv" style="margin-top:12px"><dt>Сцени в С1</dt><dd>${esc(d.scenes)}</dd><dt>Глас</dt><dd>${esc(c[7])}</dd></dl></div>${right}</div></section>
+ <section class="dos-sec" id="d-vis"><h3>Визия</h3>${d.groups.map(([g,cls,items])=>`<h4 style="font-size:20px;margin:18px 0 10px">${esc(g)}</h4><div class="gal ${cls}">${items.map(i=>gi(i[0],i[1],i[2],i[3],cls)).join('')}</div>`).join('')}${d.exNote?`<p style="margin:14px 0 0">${esc(d.exNote)}</p>`:''}<p class="src" style="margin-top:12px">Всички изображения са одобрени и проверени по SHA-256 срещу манифеста на пакета. Тук са намалени за уеб; оригиналите са в Drive.</p></section>
+ ${d.exps?`<section class="dos-sec" id="d-exp"><h3>Изражения · ${esc(d.exps.t)}</h3><div class="gal sq">${d.exps.items.map(([c2,t])=>gi(c2,t,d.exps.v,d.exps.src,'sq',true)).join('')}</div>${pershots}</section>`:''}
+ ${play?`<section class="dos-sec" id="d-play"><h3>Игра и глас</h3><div class="cols">${play}</div></section>`:''}
+ <section class="dos-sec" id="d-hist"><h3>История на одобренията</h3><ul class="hist">${d.hist.map(h=>`<li>${esc(h)}</li>`).join('')}</ul><p class="src" style="margin-top:10px">По документите на пакета, ${esc(d.date)}</p></section>
+ <section class="dos-sec" id="d-docs"><h3>Документи в Drive</h3><div class="docs">${d.docs.map(([t,f])=>`<a href="${DRV}${f}/view" target="_blank" rel="noopener"><b>${esc(t)}</b><span class="src">Отваря се в Google Drive ↗</span></a>`).join('')}</div></section>`;
+};
 const CH=[
 ['ABS-HF-01','Калоян','hist','The Reluctant Voice of Reason','locked','pending','pack','Лек шотландски или северноанглийски (тест)','Не се появява в С1; ездачите на хълма → С2','Конят: M01 или M02 — нерешено.','ABS-HF-01'],
 ['ABS-HF-02','Балдуин','hist','The Unshakeable Imperial Ego','locked','pending','pack','Аристократичен английски','5, 12, 17, 18','Рус, гладко избръснат (Variant C). EXP-04, PER-04 в сц. 18.','ABS-HF-02'],
@@ -697,22 +764,6 @@ const CM=[['HA-01','Хронология','<path d="M24 6v6M24 36v6M10 24a14 14 
 $('canonmini').innerHTML=CM.map(([i,n,d])=>`<a href="#canon"><svg viewBox="0 0 48 48" ${P2}>${d}</svg><span class="id" style="font-size:11px">${i}</span><span>${n}</span></a>`).join('');
 
 
-const lb=$('lb');
-const openLb=(src,cap)=>{$('lbi').src=src;$('lbc').textContent=cap;try{lb.showModal()}catch(_){lb.setAttribute('open','')}};
-$('lbx').onclick=()=>lb.close();lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
-document.addEventListener('click',e=>{const g=e.target.closest('[data-lb]');if(g)openLb(g.dataset.lb,g.dataset.cap||'')});
-const drawDos=id=>{const d=DOS[id];const c=CH.find(x=>x[0]===id);const P=`dossier/${d.dir}/`;
- const gi=(code,t,v,n,cls)=>`<button type="button" class="gi" data-lb="${P}${code}.webp" data-cap="${esc(id+'-'+code+' · '+t+' · '+v+' — '+n)}"><img src="${P}${code}${cls==='sq'?'':'_t'}.webp" alt="${esc(t)}" loading="lazy"><span><span class="id">${esc(code)} · ${esc(v)}</span><b>${esc(t)}</b></span></button>`;
- $('dos').innerHTML=`<a class="dos-back" href="#atlas">← Атлас на персонажите</a>
- <div class="dos-hero"><img src="avatars/${id}.webp" alt=""><div><span class="id">${esc(id)} · досие</span><h2>${esc(d.name)}</h2><p class="tag">${esc(d.tag)} · ${esc(d.en)}</p><div class="chips">${st(c[4]).replace('Заключено','Визия: заключено')} ${st(c[5]).replace('Предстои','Глас: предстои')} ${st(c[6])}</div><p class="src" style="margin:10px 0 0">${esc(d.lock)}</p></div></div>
- <nav class="dos-nav" aria-label="Раздели на досието"><a href="#d-prof">Профил</a><a href="#d-vis">Визия</a><a href="#d-exp">Изражения</a><a href="#d-play">Игра и глас</a><a href="#d-hist">История</a><a href="#d-docs">Документи</a></nav>
- <section class="dos-sec" id="d-prof"><h3>Профил</h3><div class="cols"><div class="card">${d.profile.map(p=>`<p style="margin:0 0 10px">${esc(p)}</p>`).join('')}<dl class="kv" style="margin-top:12px"><dt>Сцени в С1</dt><dd>${esc(d.scenes)}</dd><dt>Глас</dt><dd>${esc(c[7])}</dd></dl></div><div class="card"><div class="meters">${d.meters.map(([n,v])=>`<div class="meter"><span>${esc(n)}</span><span class="id">${v}/10</span><i><b style="width:${v*10}%"></b></i></div>`).join('')}</div><p class="src" style="margin:12px 0 0">${esc(d.meterNote)}</p></div></div></section>
- <section class="dos-sec" id="d-vis"><h3>Визия</h3>${d.groups.map(([g,cls,items])=>`<h4 style="font-size:20px;margin:18px 0 10px">${esc(g)}</h4><div class="gal ${cls}">${items.map(i=>gi(i[0],i[1],i[2],i[3],cls)).join('')}</div>`).join('')}<p class="src" style="margin-top:12px">Всички изображения са LOCKED и проверени по SHA-256 срещу Asset Manifest. Тук са намалени за уеб; оригиналите са в Drive.</p></section>
- <section class="dos-sec" id="d-exp"><h3>Изражения · Expression Lock v1.1</h3><div class="gal sq">${d.exps.map(([c2,t])=>gi(c2,t,'v1.1','изрязано от P01 без промяна','sq')).join('')}</div></section>
- <section class="dos-sec" id="d-play"><h3>Игра и глас</h3><div class="cols"><div class="card"><h4 style="font-size:20px;margin:0 0 8px">Тяло</h4><p style="margin:0">${esc(d.body)}</p><h4 style="font-size:20px;margin:16px 0 8px">Глас</h4><p style="margin:0">${esc(d.voice)}</p><h4 style="font-size:20px;margin:16px 0 8px">Комедийният ритъм</h4><div class="beat">${d.beat.map(b=>`<b>${b}</b>`).join('→')}</div></div><div class="card"><h4 style="font-size:20px;margin:0 0 8px">Performance Lock v1.2</h4><ul class="list">${d.pers.map(([a,b,c2])=>`<li><span class="id">${a}</span><span>${esc(b)} <span class="src">· ${c2}</span></span></li>`).join('')}</ul><h4 style="font-size:20px;margin:16px 0 8px">По ситуации</h4><dl class="kv">${d.contexts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl></div></div></section>
- <section class="dos-sec" id="d-hist"><h3>История на одобренията</h3><ul class="hist">${d.hist.map(h=>`<li>${esc(h)}</li>`).join('')}</ul><p class="src" style="margin-top:10px">Revision History, ${esc(d.date)}</p></section>
- <section class="dos-sec" id="d-docs"><h3>Документи в Drive</h3><div class="docs">${d.docs.map(([t,f])=>`<a href="${DRV}${f}/view" target="_blank" rel="noopener"><b>${esc(t)}</b><span class="src">Отваря се в Google Drive ↗</span></a>`).join('')}</div></section>`;
-};
 document.querySelector('#dos').addEventListener('click',e=>{const a=e.target.closest('.dos-nav a');if(a){e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}});
 
 const VIEWS=['overview','story','atlas','canon','visual','next'];
