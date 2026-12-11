@@ -258,6 +258,47 @@ main{margin:0 auto}
 .canon-mini svg{width:30px;height:30px;color:var(--gold)}
 .cand{position:absolute;left:8px;top:8px;font:700 12px 'PT Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--bg);background:var(--steel);border-radius:4px;padding:3px 7px}
 .face .fr{position:relative}
+
+/* --- досие --- */
+.dos-back{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:none;font-weight:700;margin-bottom:12px}
+.dos-hero{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:start;margin-bottom:8px}
+.dos-hero img{width:200px;height:200px;object-fit:cover;border-radius:8px;border:1px solid var(--gold)}
+.dos-hero h2{font-size:clamp(32px,4vw,48px)}
+.dos-hero .tag{font-style:italic;color:var(--quiet);font-size:18px;margin:4px 0 10px}
+.dos-hero .chips{display:flex;flex-wrap:wrap;gap:8px 18px}
+@media(max-width:640px){.dos-hero{grid-template-columns:96px minmax(0,1fr);gap:14px}.dos-hero img{width:96px;height:96px}}
+.dos-nav{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 24px;position:sticky;top:48px;z-index:5;background:var(--bg);padding:8px 0}
+.dos-nav a{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.dos-nav a:hover{border-color:var(--gold);color:var(--gold)}
+.dos-sec{margin-bottom:32px;scroll-margin-top:110px}
+.dos-sec>h3{font-size:28px;margin-bottom:12px}
+.meters{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px 24px}
+.meter{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:15px}
+.meter i{grid-column:1/-1;height:6px;border-radius:3px;background:#121314;overflow:hidden}
+.meter i b{display:block;height:100%;background:linear-gradient(90deg,#8d7443,var(--gold))}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,180px),1fr));gap:12px}
+.gal.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.gi{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;padding:0;cursor:zoom-in;text-align:left;color:inherit;font:inherit;display:grid}
+.gi:hover{border-color:var(--gold)}
+.gi img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:#111}
+.gal.wide .gi img{aspect-ratio:auto;object-fit:contain}
+.gal.sq .gi img{aspect-ratio:1}
+.gi span{padding:8px 10px;display:grid;gap:2px;font-size:14px}
+.gi .id{font-size:12px}
+.beat{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+.beat b{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-weight:400}
+.hist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.hist li{padding-left:16px;border-left:2px solid var(--gold);font-size:15px}
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.docs a{display:grid;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);text-decoration:none}
+.docs a:hover{border-color:var(--gold)}
+.lb{max-width:96vw;max-height:94vh;width:auto;padding:0;background:#0d0c0a;border:1px solid var(--line);border-radius:8px}
+.lb::backdrop{background:rgba(0,0,0,.85)}
+.lb img{display:block;max-width:94vw;max-height:84vh;object-fit:contain;margin:0 auto}
+.lbc{padding:10px 14px;font-size:14px;color:var(--quiet)}
+.lbx{position:absolute;top:8px;right:8px;background:rgba(13,12,10,.7)}
+.dos-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:var(--gold);color:var(--bg);font-weight:700;text-decoration:none;justify-self:start}
+.pc .dmark{position:absolute;right:8px;top:8px;font:700 11px 'PT Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;background:rgba(13,12,10,.75);color:var(--gold);border:1px solid var(--gold);border-radius:4px;padding:2px 6px}
 /* визуални пакети */
 .packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
 .pack{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:10px;align-content:start}
@@ -366,7 +407,6 @@ main{margin:0 auto}
   </div>
   <div class="secT">Лицата на сезона</div>
   <div class="faces" id="faces" style="margin:0 0 24px"></div>
-  </div>
   <div class="secT">Заключвания</div>
   <div class="locks" id="locks"></div>
   <div class="secT gap">Сезон I</div>
@@ -426,7 +466,9 @@ main{margin:0 auto}
     <div class="card"><h3>Решения</h3><ul class="list" id="todo2"></ul></div>
   </div>
 </section>
+<section id="v-dossier" class="view"><div id="dos"></div></section>
 </main>
+<dialog id="lb" class="lb"><button type="button" class="x lbx" id="lbx" aria-label="Затвори">✕</button><img id="lbi" alt=""><div class="lbc" id="lbc"></div></dialog>
 </div>
 
 <script>
@@ -511,6 +553,30 @@ $('vers').innerHTML=VER.map(([v,s,n])=>`<tr><td data-l="Версия"><span clas
 
 const sil='<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="34" r="18" fill="currentColor"/><path d="M14 100c2-26 18-40 36-40s34 14 36 40z" fill="currentColor"/></svg>';
 // [id, име, вид, архетип, визия, глас, пакет, акцент, сцени, бележка, аватар]
+const DRV='https://drive.google.com/file/d/';
+const DOS={'ABS-HF-02':{
+ name:'Балдуин Фландърски',en:'Baldwin of Flanders · Latin Emperor',tag:'The Unshakeable Imperial Ego',
+ lock:'Character Card & Comedy Character Profile v1.0 · LOCKED · 6.12.2026',
+ profile:['Около 33 г. Variant C: светлоруса до тъмноруса вълниста коса, сини очи, гладко избръснат, западноаристократичен. Измислен кастинг, не исторически портрет.','Интелигентен, помпозен, театрален, самовлюбен. Хуморът идва от сблъсъка между егото и действителността. Не е клоун, страхливец или идиот. Играе всичко сериозно и никога доброволно не се разделя с представата за собственото си величие.'],
+ meters:[['Императорско самочувствие',10],['Помпозност',10],['Самолюбие',10],['Театралност',9],['Чувствителност към обиди',9],['Емоционална експресивност',9],['Пресметливост',7],['Приспособимост',4],['Самоирония',1]],
+ meterNote:'Режисьорски профил — условни стойности, не историческа психология.',
+ voice:'Авторитетен, отчетлив, тържествен дори в банални реплики. Драматични паузи, внезапно повишаване при обида, многословие при несигурност. Без постоянно крещене и без карикатурен акцент. В английската версия: аристократичен английски, церемониална дикция.',
+ body:'Изправен гръб, изпъчени гърди, прецизна церемониална походка, оценяващ поглед, широки ораторски движения. Кратко застиване преди реакция, после възстановяване на царствената стойка. Повдигнатата брадичка не е единствената поза.',
+ beat:['EXP-02','EXP-05','EXP-06','EXP-04','EXP-07','EXP-08'],
+ contexts:[['Дворец','максимална церемониалност'],['Военен съвет','слуша, за да бъде потвърден'],['Бой','демонстративен героизъм и прикрита паника'],['На кон','конят е контрапункт'],['Плен','въображаем дворец']],
+ groups:[
+  ['Идентичност','wide',[['I01','Identity Lock · Variant C','v1.0','Важи само десният панел C.'],['P01','Expression Lock','v1.1','Източник на осемте изражения.']]],
+  ['Облекло','',[['N01','Императорско облекло','v1.3','Приглушено, без знамена. Орлите — само декоративна реконструкция.'],['F01','Императорски цял ръст','v1.3','Одобрена приглушена версия.'],['N02','Благородническо облекло','v1.3','Правдоподобна гражданска реконструкция.'],['C01','Походно облекло','v1.0','Без императорски регалии.']]],
+  ['Бойно снаряжение','',[['B01','Бойно облекло','v1.1','Ризница, кремав сюрко с червен кръст, фламандският лъв.'],['B02','В бой, с шлем','v1.1','Шлемът тук е еталон.']]],
+  ['На кон','',[['M01','Портрет на кон','v1.3','Бяло-сив кон, без покривало.'],['M02','В атака на кон','v1.3','Приета разлика в украсата на шлема.']]],
+  ['Пленът','',[['CAP-F01','Облекло в плен','v1.0','Дрипи, сандали, окови. Без регалии.']]],
+  ['Справочни листове','wide',[['E01','Снаряжение и хералдика','v1.1','Черен лъв на старо злато. Червеният кръст не означава членство в орден.'],['PER','Performance Sheet','v1.2','PER-01 е само текстов; PER-06 добавен при заключването на профила.'],['CAP','Пленът · разказни кадри','v1.8','Затворът и сюжетите са художествена измислица.']]]],
+ exps:[['EXP-01','Imperial Neutral'],['EXP-02','Smug Confidence'],['EXP-03','Noble Offence'],['EXP-04','Concealed Panic'],['EXP-05','Pompous Certainty'],['EXP-06','Awkward Realisation'],['EXP-07','Forced Composure'],['EXP-08','Unjustified Triumph']],
+ pers:[['PER-01','Imperial Stride','EXP-01/02'],['PER-02','Grand Proclamation','EXP-05/08'],['PER-03','Dignified Dismissal','EXP-03/07'],['PER-04','Imperial Adjustment','EXP-07/02'],['PER-05','Composure in Chaos','EXP-04/06/07/08'],['PER-06','Imperial Schemer','EXP-02/05/08']],
+ scenes:'5, 12, 17, 18',
+ hist:['I01 v1.0 Variant C одобрен (десният панел).','P01 v1.1 одобрен; 8 изрязани изражения без загуба.','N01 v1.3 и F01 v1.3 — приглушени, без знамена; заменят по-ранните версии.','N02 v1.3 и C01 v1.0 одобрени.','B01/B02/E01 v1.1 приглушени заменят първите одобрения v1.0.','M01 v1.3 заменя церемониалните варианти; M02 v1.3 одобрен с разлика в шлема.','PER v1.2; PER-06 добавен при заключването на профила.','CAP v1.8 и CAP-F01 v1.0 одобрени.','R01 v1.1 Master Reference Sheet одобрен.','Character Card & Profile v1.0 заключен. Видеовалидацията — в реалната продукция.'],
+ docs:[['Character Card & Profile v1.0','1GS_urNdWwwvl8-eOGpTKoE9AHy_rvDN6'],['Asset Manifest (SHA-256)','1X_Igl44dc-wx8bDN7RmpFHgsq7r3pwo_'],['Revision History','1jgph-LwOsAHkd0LmoAAe6eFFaCQqALBS'],['Visual Historical Audit v1.0','1FBr_ixyQHyvfZWOeXnXMvoFbfl2LRRxs'],['I2V Prompt Library v1.0','1Qcttm5cOZoDlLLkTYaWc7nKGFKiYNAIj'],['R01 Master Reference Sheet v1.1 (11 MB)','1GPk3D2dmD7lgD5t15UHphR8ZUsrZh9yq']],
+ dir:'HF-02',date:'6.12.2026'}};
 const CH=[
 ['ABS-HF-01','Калоян','hist','The Reluctant Voice of Reason','locked','pending','pack','Лек шотландски или северноанглийски (тест)','Не се появява в С1; ездачите на хълма → С2','Конят: M01 или M02 — нерешено.','ABS-HF-01'],
 ['ABS-HF-02','Балдуин','hist','The Unshakeable Imperial Ego','locked','pending','pack','Аристократичен английски','5, 12, 17, 18','Рус, гладко избръснат (Variant C). EXP-04, PER-04 в сц. 18.','ABS-HF-02'],
@@ -535,11 +601,11 @@ let kf='all';
 const area=(lbl,s)=>`<div><span>${lbl}</span>${s==='—'?'<span class="src">—</span>':st(s)}</div>`;
 const port=c=>c[10]?`<img src="avatars/${c[10]}.webp" alt="${esc(c[1])}" loading="lazy" width="256" height="256">${c[4]==='candidate'?'<span class="cand">Кандидат</span>':''}`:`<div class="no">${sil}<span>Няма одобрен портрет</span></div>`;
 const drawC=()=>{$('cfilt').innerHTML=Object.entries(KIND).map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k===kf}">${n}</button>`).join('');
- $('cgrid').innerHTML=CH.map((c,i)=>[c,i]).filter(([c])=>kf==='all'||c[2]===kf).map(([c,i])=>`<button type="button" class="pc" data-i="${i}"><div class="por">${port(c)}</div><div class="b"><span class="id">${esc(c[0]==='—'?'ID предстои':c[0])}</span><h3>${esc(c[1])}</h3><span class="arch">${esc(c[3])}</span><div class="areas">${area('Визия',c[4])}${area('Глас',c[5])}</div></div></button>`).join('');};
+ $('cgrid').innerHTML=CH.map((c,i)=>[c,i]).filter(([c])=>kf==='all'||c[2]===kf).map(([c,i])=>`<button type="button" class="pc" data-i="${i}"><div class="por">${port(c)}${DOS[c[0]]?'<span class="dmark">Досие</span>':''}</div><div class="b"><span class="id">${esc(c[0]==='—'?'ID предстои':c[0])}</span><h3>${esc(c[1])}</h3><span class="arch">${esc(c[3])}</span><div class="areas">${area('Визия',c[4])}${area('Глас',c[5])}</div></div></button>`).join('');};
 $('cfilt').addEventListener('click',e=>{const b=e.target.closest('button');if(b){kf=b.dataset.k;drawC()}});
 $('cgrid').addEventListener('click',e=>{const b=e.target.closest('.pc');if(!b)return;const c=CH[+b.dataset.i];
- $('dlgc').innerHTML=`<div class="top">${c[10]?`<img src="avatars/${c[10]}.webp" alt="">`:'<div class="ph"></div>'}<div><span class="id">${esc(c[0]==='—'?'ID предстои':c[0])}</span><h3>${esc(c[1])}</h3><span class="src"><i>${esc(c[3])}</i></span></div><button type="button" class="x" id="xc" aria-label="Затвори">✕</button></div><dl class="kv"><dt>Визия</dt><dd>${st(c[4])}</dd><dt>Глас</dt><dd>${c[5]==='—'?'—':st(c[5])} <span class="src">${esc(c[7])}</span></dd><dt>Пакет</dt><dd>${st(c[6])}</dd><dt>Сцени в С1</dt><dd>${esc(c[8])}</dd><dt>Бележка</dt><dd>${esc(c[9])}</dd></dl>`;
- const d=$('dlg');try{d.showModal()}catch(_){d.setAttribute('open','')}$('xc').onclick=()=>d.close();});
+ $('dlgc').innerHTML=`<div class="top">${c[10]?`<img src="avatars/${c[10]}.webp" alt="">`:'<div class="ph"></div>'}<div><span class="id">${esc(c[0]==='—'?'ID предстои':c[0])}</span><h3>${esc(c[1])}</h3><span class="src"><i>${esc(c[3])}</i></span></div><button type="button" class="x" id="xc" aria-label="Затвори">✕</button></div><dl class="kv"><dt>Визия</dt><dd>${st(c[4])}</dd><dt>Глас</dt><dd>${c[5]==='—'?'—':st(c[5])} <span class="src">${esc(c[7])}</span></dd><dt>Пакет</dt><dd>${st(c[6])}</dd><dt>Сцени в С1</dt><dd>${esc(c[8])}</dd><dt>Бележка</dt><dd>${esc(c[9])}</dd></dl>${DOS[c[0]]?`<a class="dos-btn" href="#dossier/${c[0]}" id="dosgo">Пълно досие →</a>`:''}`;
+ const d=$('dlg');try{d.showModal()}catch(_){d.setAttribute('open','')}$('xc').onclick=()=>d.close();const dg=$('dosgo');if(dg)dg.onclick=()=>d.close();});
 $('dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close()});
 drawC();
 
@@ -631,13 +697,32 @@ const CM=[['HA-01','Хронология','<path d="M24 6v6M24 36v6M10 24a14 14 
 $('canonmini').innerHTML=CM.map(([i,n,d])=>`<a href="#canon"><svg viewBox="0 0 48 48" ${P2}>${d}</svg><span class="id" style="font-size:11px">${i}</span><span>${n}</span></a>`).join('');
 
 
+const lb=$('lb');
+const openLb=(src,cap)=>{$('lbi').src=src;$('lbc').textContent=cap;try{lb.showModal()}catch(_){lb.setAttribute('open','')}};
+$('lbx').onclick=()=>lb.close();lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+document.addEventListener('click',e=>{const g=e.target.closest('[data-lb]');if(g)openLb(g.dataset.lb,g.dataset.cap||'')});
+const drawDos=id=>{const d=DOS[id];const c=CH.find(x=>x[0]===id);const P=`dossier/${d.dir}/`;
+ const gi=(code,t,v,n,cls)=>`<button type="button" class="gi" data-lb="${P}${code}.webp" data-cap="${esc(id+'-'+code+' · '+t+' · '+v+' — '+n)}"><img src="${P}${code}${cls==='sq'?'':'_t'}.webp" alt="${esc(t)}" loading="lazy"><span><span class="id">${esc(code)} · ${esc(v)}</span><b>${esc(t)}</b></span></button>`;
+ $('dos').innerHTML=`<a class="dos-back" href="#atlas">← Атлас на персонажите</a>
+ <div class="dos-hero"><img src="avatars/${id}.webp" alt=""><div><span class="id">${esc(id)} · досие</span><h2>${esc(d.name)}</h2><p class="tag">${esc(d.tag)} · ${esc(d.en)}</p><div class="chips">${st(c[4]).replace('Заключено','Визия: заключено')} ${st(c[5]).replace('Предстои','Глас: предстои')} ${st(c[6])}</div><p class="src" style="margin:10px 0 0">${esc(d.lock)}</p></div></div>
+ <nav class="dos-nav" aria-label="Раздели на досието"><a href="#d-prof">Профил</a><a href="#d-vis">Визия</a><a href="#d-exp">Изражения</a><a href="#d-play">Игра и глас</a><a href="#d-hist">История</a><a href="#d-docs">Документи</a></nav>
+ <section class="dos-sec" id="d-prof"><h3>Профил</h3><div class="cols"><div class="card">${d.profile.map(p=>`<p style="margin:0 0 10px">${esc(p)}</p>`).join('')}<dl class="kv" style="margin-top:12px"><dt>Сцени в С1</dt><dd>${esc(d.scenes)}</dd><dt>Глас</dt><dd>${esc(c[7])}</dd></dl></div><div class="card"><div class="meters">${d.meters.map(([n,v])=>`<div class="meter"><span>${esc(n)}</span><span class="id">${v}/10</span><i><b style="width:${v*10}%"></b></i></div>`).join('')}</div><p class="src" style="margin:12px 0 0">${esc(d.meterNote)}</p></div></div></section>
+ <section class="dos-sec" id="d-vis"><h3>Визия</h3>${d.groups.map(([g,cls,items])=>`<h4 style="font-size:20px;margin:18px 0 10px">${esc(g)}</h4><div class="gal ${cls}">${items.map(i=>gi(i[0],i[1],i[2],i[3],cls)).join('')}</div>`).join('')}<p class="src" style="margin-top:12px">Всички изображения са LOCKED и проверени по SHA-256 срещу Asset Manifest. Тук са намалени за уеб; оригиналите са в Drive.</p></section>
+ <section class="dos-sec" id="d-exp"><h3>Изражения · Expression Lock v1.1</h3><div class="gal sq">${d.exps.map(([c2,t])=>gi(c2,t,'v1.1','изрязано от P01 без промяна','sq')).join('')}</div></section>
+ <section class="dos-sec" id="d-play"><h3>Игра и глас</h3><div class="cols"><div class="card"><h4 style="font-size:20px;margin:0 0 8px">Тяло</h4><p style="margin:0">${esc(d.body)}</p><h4 style="font-size:20px;margin:16px 0 8px">Глас</h4><p style="margin:0">${esc(d.voice)}</p><h4 style="font-size:20px;margin:16px 0 8px">Комедийният ритъм</h4><div class="beat">${d.beat.map(b=>`<b>${b}</b>`).join('→')}</div></div><div class="card"><h4 style="font-size:20px;margin:0 0 8px">Performance Lock v1.2</h4><ul class="list">${d.pers.map(([a,b,c2])=>`<li><span class="id">${a}</span><span>${esc(b)} <span class="src">· ${c2}</span></span></li>`).join('')}</ul><h4 style="font-size:20px;margin:16px 0 8px">По ситуации</h4><dl class="kv">${d.contexts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl></div></div></section>
+ <section class="dos-sec" id="d-hist"><h3>История на одобренията</h3><ul class="hist">${d.hist.map(h=>`<li>${esc(h)}</li>`).join('')}</ul><p class="src" style="margin-top:10px">Revision History, ${esc(d.date)}</p></section>
+ <section class="dos-sec" id="d-docs"><h3>Документи в Drive</h3><div class="docs">${d.docs.map(([t,f])=>`<a href="${DRV}${f}/view" target="_blank" rel="noopener"><b>${esc(t)}</b><span class="src">Отваря се в Google Drive ↗</span></a>`).join('')}</div></section>`;
+};
+document.querySelector('#dos').addEventListener('click',e=>{const a=e.target.closest('.dos-nav a');if(a){e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}});
+
 const VIEWS=['overview','story','atlas','canon','visual','next'];
 const nav=$('nav'),menu=$('menu');
 menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
-const route=()=>{const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'overview';
- VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
- nav.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- nav.classList.remove('open');menu.setAttribute('aria-expanded','false');window.scrollTo(0,0);};
+const route=()=>{const h=location.hash.slice(1);const did=h.startsWith('dossier/')?h.slice(8):null;const v=did&&DOS[did]?'dossier':VIEWS.includes(h)?h:'overview';
+ if(v==='dossier')drawDos(did);
+ [...VIEWS,'dossier'].forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+ nav.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+(v==='dossier'?'atlas':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ nav.classList.remove('open');menu.setAttribute('aria-expanded','false');if(v==='dossier'){const m=document.querySelector('main');window.scrollTo(0,m.offsetTop-50)}else window.scrollTo(0,0);};
 addEventListener('hashchange',route);route();
 }
 </script>
