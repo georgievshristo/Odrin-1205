@@ -174,7 +174,7 @@ a.ep{color:inherit;text-decoration:none}a.ep:hover{border-color:var(--gold)}
 .epbtn button[aria-pressed=true]{background:var(--gold);color:var(--bg);border-color:var(--gold)}
 @media(max-width:640px){.hero .cap{grid-template-columns:1fr}}
 .hero .cap .id{white-space:normal}
-.faces{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:24px}
+.faces{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin-top:24px}
 @media(max-width:700px){.faces{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .face{display:grid;gap:6px;text-decoration:none;color:var(--ink);font-size:13px;line-height:1.25;text-align:center}
 .face .fr{aspect-ratio:1;border-radius:6px;overflow:hidden;border:1px solid var(--gold);background:var(--panel2);display:grid;place-items:center;transition:transform .25s}
@@ -334,15 +334,15 @@ main{margin:0 auto}
   <nav class="nav" id="nav" aria-label="Раздели">
     <a href="#overview">Общ преглед</a><a href="#story">История</a><a href="#atlas">Атлас на персонажите</a><a href="#canon">Канон</a><a href="#visual">Визуални материали</a><a href="#next">Предстоящи задачи</a>
   </nav>
-  <span class="foot">Данни към 10.12.2026</span>
+  <span class="foot">Данни към 11.12.2026</span>
 </div></div>
 <main>
-<div class="truth" style="margin-top:4px"><span class="st draft" data-st="draft"></span><span>Данни от проекта в Claude и от Drive към 10.12.2026, въведени ръчно. Таблото не се обновява само: кажи „обнови таблото“.</span></div>
+<div class="truth" style="margin-top:4px"><span class="st draft" data-st="draft"></span><span>Данни от проекта в Claude и от Drive към 11.12.2026, въведени ръчно. Таблото не се обновява само: кажи „обнови таблото“.</span></div>
 
 <section id="v-overview" class="view">
   <div class="tiles">
     <a class="tile" href="#story"><span class="k">Сценарий С1</span><b>v0.5 · заключен</b>__ST_locked__<span class="ti">__ICO_scroll__</span></a>
-    <a class="tile" href="#atlas"><span class="k">Кастинг</span><b>4 / 7 лица</b><span class="src">Wave 1 · основните персонажи</span><span class="ti">__ICO_mask__</span></a>
+    <a class="tile" href="#atlas"><span class="k">Кастинг</span><b>5 / 8 лица</b><span class="src">Wave 1 · основните персонажи</span><span class="ti">__ICO_mask__</span></a>
     <a class="tile" href="#visual"><span class="k">Реквизит</span><b>Зелевият индекс</b><span class="src">ABS-PR-01 · REF v1.0</span><img class="ti" src="img/prop_cabbage.webp" alt=""></a>
     <a class="tile" href="#canon"><span class="k">Език и звук</span><b>EN оригинал</b><span class="src">BG субтитри · Derry за града</span><span class="ti">__ICO_horn__</span></a>
   </div>
@@ -353,7 +353,7 @@ main{margin:0 auto}
         <b style="font:600 22px 'Cormorant Garamond',serif">Предпродукция · сценарий v0.5</b>
         <div class="chips" id="s1locks"></div>
         <div class="prog" aria-hidden="true"><i style="width:38%"></i></div>
-        <span class="src">2 от 6 заключвания и 4 от 7 основни лица. 24 сцени, още няма заснети кадри.</span>
+        <span class="src">2 от 6 заключвания и 5 от 8 лица от Wave 1. 24 сцени, още няма заснети кадри.</span>
       </div></div>
       <div class="secT" style="margin-top:20px;font-size:18px">Последни промени</div>
       <ul class="list" id="recent"></ul>
@@ -393,7 +393,7 @@ main{margin:0 auto}
 </section>
 
 <section id="v-atlas" class="view">
-  <div class="head"><span class="id">Атлас на персонажите</span><h2>4 заключени лица и 1 кандидат от 18 персонажа и групи</h2></div>
+  <div class="head"><span class="id">Атлас на персонажите</span><h2>5 заключени лица и 1 кандидат от 18 персонажа и групи</h2></div>
   <div class="rule"></div>
   <div class="filters" id="cfilt"></div>
   <div class="grid" id="cgrid"></div>
@@ -412,14 +412,14 @@ main{margin:0 auto}
 </section>
 
 <section id="v-visual" class="view">
-  <div class="head"><span class="id">Визуални материали</span><h2>4 персонажни пакета в Drive, 1 реквизит, атлас v0.4</h2></div>
+  <div class="head"><span class="id">Визуални материали</span><h2>5 персонажни пакета в Drive, 1 реквизит, атлас v0.5</h2></div>
   <div class="rule"></div>
   <div class="packs" id="packs"></div>
   <p class="src gap">Оригиналите са разархивираните папки в Drive („Одрин 1205“). ZIP файловете са архив.</p>
 </section>
 
 <section id="v-next" class="view">
-  <div class="head"><span class="id">Предстоящи задачи</span><h2>Следващата стъпка е кастингът на Дандоло</h2></div>
+  <div class="head"><span class="id">Предстоящи задачи</span><h2>Дандоло е готов; следващ по реда на Wave 2 е Лунатикът</h2></div>
   <div class="rule"></div>
   <div class="cols">
     <div class="card"><h3>Работа</h3><ul class="list" id="todo"></ul></div>
@@ -442,13 +442,13 @@ const ST={locked:['wax','Заключено'],approved:['ok','Одобрено']
 const st=k=>`<span class="st ${ST[k][0]}">${IC[ST[k][0]]}${ST[k][1]}</span>`;
 document.querySelectorAll('[data-st]').forEach(e=>{e.outerHTML=st('draft').replace('Чернова','Прототип')});
 
-const LOCKS=[['Creative Screenplay Lock','locked','Запазен чрез v0.5'],['Historical Lock','approved','На сценарно ниво'],['Language & Audio v1.0','approved','Английски оригинал + BG субтитри'],['Visual & Character Lock','partial','4 заключени лица'],['Voice Lock','pending','След аудиотестове'],['Production Lock','pending','—']];
+const LOCKS=[['Creative Screenplay Lock','locked','Запазен чрез v0.5'],['Historical Lock','approved','На сценарно ниво'],['Language & Audio v1.0','approved','Английски оригинал + BG субтитри'],['Visual & Character Lock','partial','5 заключени лица · Atlas Wave 1 v0.5'],['Voice Lock','pending','След аудиотестове'],['Production Lock','pending','—']];
 $('locks').innerHTML=LOCKS.map(([n,s,d])=>`<div class="lock ${ST[s][0]}"><b>${esc(n)}</b>${st(s)}<span class="src">${esc(d)}</span></div>`).join('');
 const EP=[['E01','Градът, който не е обсаден','locked','Сценарий v0.5'],['E02','Репетицията','working','Story Arc v0.2'],['E03','Тринадесети','working','Story Arc v0.2'],['E04','Слепите водят','open','Развръзката е отворена']];
 $('season').innerHTML=EP.map(([n,t,s,d])=>`<a class="ep" href="#story"><span class="id">ABS-S01${n}</span><b>${esc(t)}</b>${st(s)}<span class="src">${esc(d)}</span></a>`).join('');
 const PEND=[['N-01','Сц. 17: „чува камбаните“ → семантрон? Изисква v0.6'],['N-02','Сц. 9А EN: остава ли „foragers“?'],['M01/M02','Конят на Калоян: кой вариант'],['E04','Развръзката на Серия 4'],['ZIP','Съдбата на ZIP архивите след проверка']];
 $('pending').innerHTML=PEND.map(([i,t])=>`<li><span class="id">${esc(i)}</span><span>${esc(t)}</span></li>`).join('');
-const REC=[['10.12','Hub Visual v1.0 — стил и 4 портрета (ChatGPT)'],['10.12','ABS-UC-02 Зеленчукопродавачът — визията заключена'],['10.12','Props Atlas — работен регистър v0.1; ABS-PR-01 Зелевият индекс'],['10.12','Целият проект качен в Drive'],['09.12','Episode 1 Screenplay v0.5 — действащ'],['09.12','Historical Lock — одобрен'],['09.12','Language & Audio Direction v1.0']];
+const REC=[['11.12','ABS-HF-03 Енрико Дандоло — CHARACTER DEVELOPMENT COMPLETE; Integration Pack v1.0 интегриран в Character Atlas Wave 1 v0.5'],['10.12','Hub Visual v1.0 — стил и 4 портрета (ChatGPT)'],['10.12','ABS-UC-02 Зеленчукопродавачът — визията заключена'],['10.12','Props Atlas — работен регистър v0.1; ABS-PR-01 Зелевият индекс'],['10.12','Целият проект качен в Drive'],['09.12','Episode 1 Screenplay v0.5 — действащ'],['09.12','Historical Lock — одобрен'],['09.12','Language & Audio Direction v1.0']];
 $('recent').innerHTML=REC.map(([w,t])=>`<li><span class="id">${esc(w)}</span><span>${esc(t)}</span></li>`).join('');
 
 const TH={'Нощният майстор':'#C2A264','Портата и ключовете':'#c9825f','Въпросът за камъка':'#A8BE98','Тунелът и дългът':'#91A7B8','Речта на Балдуин':'#d9c38a','Четвъртата стена':'#F1E7D5'};
@@ -516,9 +516,9 @@ const CH=[
 ['ABS-HF-02','Балдуин','hist','The Unshakeable Imperial Ego','locked','pending','pack','Аристократичен английски','5, 12, 17, 18','Рус, гладко избръснат (Variant C). EXP-04, PER-04 в сц. 18.','ABS-HF-02'],
 ['ABS-UC-01','Пазарната жена','city','The Unimpressed Observer','locked','pending','pack','Derry','2, 8, 16, 16А','Заможна гражданка, купувачка, не продавачка.','ABS-UC-01'],
 ['ABS-UC-02','Зеленчукопродавачът','city','The Entrepreneur of Nonsense','locked','pending','pack','Derry; кратък преход на български','2, 8, 11, 13, 14, 16, 16А, 17, 18','Лицето заключено 10.12. R01 и импортът в атласа чакат.','ABS-UC-02'],
-['—','Енрико Дандоло','hist','The Blind Accountant','working','pending','pending','Спокойно, прецизно, без Derry','5, 9А, 14, 17, 18','Следващият кастинг. Сляп, очите изглеждат нормални.',''],
+['ABS-HF-03','Енрико Дандоло','hist','The Pragmatist','locked','pending','pack','Спокойно, прецизно, без Derry','5, 9А, 14, 17, 18','CHARACTER DEVELOPMENT COMPLETE, одобрен 11.12.2026. Integration Pack v1.0 — интегриран в Wave 1 v0.5. Приемственост: N01 v1.0 води за костюма и регалиите, F01 v1.0 за силуета, W01 v1.0 за статичните референции за движение; P02 v1.0 пази одобрените експресии (P02 v1.1 е извлечение от атласа). R01 — общ преглед; отделните PNG — производствени референции. Видеовалидацията предстои в продукцията. Портрет: P01 v1.0 Identity Portrait.','ABS-HF-03'],
 ['—','Лунатикът (сир Анселм)','camp','The Sleeping Conqueror','working','pending','pending','Буден: без Derry','1, 4, 5, 17','Измислен персонаж.',''],
-['—','Луи дьо Блоа','hist','The Golden Boy of Chivalry','working','pending','pending','Енергично, без Derry','5, 18','Да не прилича на Балдуин в кадър.',''],
+['—','Луи дьо Блоа','hist','The Golden Boy of Chivalry','working','pending','pending','Енергично, без Derry','5, 18','Да не прилича на Балдуин в кадър. ID предстои: ABS-HF-03 е на Дандоло.',''],
 ['—','Хлебарят','city','The Man Who Keeps Baking','working','pending','pending','Derry','3, 15','Лопатата като реквизит.',''],
 ['ABS-UC-03','Старицата с билките','city','The Woman Who Has Seen It All','working','pending','pending','Derry; равен глас на разказвач','2, 6А, 16А, 19','Води финала на сезона.',''],
 ['ABS-UC-04','Магаретарят','city','The Permanently Inconvenienced Man','pending','pending','pending','Derry','2, 16, 17','—',''],
@@ -550,11 +550,11 @@ $('hx').innerHTML=HX.map(r=>`<tr><td data-l="ID"><span class="id">HA-EX-${r[0]}<
 const NN=[['N-01','Сц. 17, лагерът','„Чува камбаните“ остава след HA-06-C01','open'],['N-02','Сц. 9А, EN','„foragers“ непроменено; асиметрия БГ/EN','open'],['N-03','Бележка за арката','Редакционна промяна извън одобрения списък','minor'],['N-04','Historical Lock, р. 8','Побайтовото сравнение с v0.4 е извършено','closed']];
 $('nn').innerHTML=NN.map(r=>`<tr><td data-l="ID"><span class="id">${r[0]}</span></td><td data-l="Място">${esc(r[1])}</td><td data-l="Описание">${esc(r[2])}</td><td data-l="Статус">${st(r[3])}</td></tr>`).join('');
 
-const PK=[['ABS-HF-01','Калоян','Integration Pack v1.0','9 актива · R01 v1.0 чернова','locked'],['ABS-HF-02','Балдуин','Integration Pack v1.0','15 актива + 8 изражения (EXP) · манифест със SHA-256','locked'],['ABS-UC-01','Пазарната жена','Integration Pack v1.0','Оригинали, I01 одобрен и заключен','locked'],['ABS-UC-02','Зеленчукопродавачът','Integration Pack v1.0','P01 Identity Lock · R01 и импорт в атласа чакат','locked'],['ABS-PR-01','Зелевият индекс','Props · REF v1.0','Реквизитът от сц. 16 · Props Atlas v0.1','approved',''],['ATLAS','Character Atlas','Master Wave 1 v0.4','Действащият атлас (HTML)','approved','']];
+const PK=[['ABS-HF-01','Калоян','Integration Pack v1.0','9 актива · R01 v1.0 чернова','locked'],['ABS-HF-02','Балдуин','Integration Pack v1.0','15 актива + 8 изражения (EXP) · манифест със SHA-256','locked'],['ABS-UC-01','Пазарната жена','Integration Pack v1.0','Оригинали, I01 одобрен и заключен','locked'],['ABS-UC-02','Зеленчукопродавачът','Integration Pack v1.0','P01 Identity Lock · R01 и импорт в атласа чакат','locked'],['ABS-HF-03','Енрико Дандоло','Integration Pack v1.0','11 PNG + документация · интегриран в Wave 1 v0.5 · N01 v1.0 води за костюма и регалиите · видеовалидация в продукцията','locked'],['ABS-PR-01','Зелевият индекс','Props · REF v1.0','Реквизитът от сц. 16 · Props Atlas v0.1','approved',''],['ATLAS','Character Atlas','Master Wave 1 v0.5','Действащият атлас (HTML), 11.12.2026 · интегриран Дандоло','approved','']];
 $('packs').innerHTML=PK.map(([id,n,k,d,s,img])=>`<div class="pack"><div class="row">${img===''?'':`<img src="avatars/${id}.webp" alt="">`}<div><span class="id">${esc(id)}</span><h3>${esc(n)}</h3></div></div><span class="src">${esc(k)}</span>${st(s)}<span>${esc(d)}</span></div>`).join('')+
  [['ABS-UC-03 · ABS-UC-04 · ABS-AN-01','Старицата, Магаретарят, Магарето'],['Video Test Archive','Gemini / Flow / OpenArt'],['Voice Casting','ElevenLabs · Derry за градската общност']].map(([id,n])=>`<div class="pack empty"><span class="id">${esc(id)}</span><h3>${esc(n)}</h3>${st('pending')}</div>`).join('');
 
-const TODO=[['Кастинг','Енрико Дандоло — първа визуална посока','working'],['ABS-UC-02','R01 и импорт в Character Atlas','pending'],['Voice','Аудиотестове → Voice Lock','pending'],['Wave 2','Лунатикът, Луи, Хлебарят, Старицата','pending'],['Drive','Качване на 4-те документа от 10.12','pending'],['S01E02','Сценарий на Серия 2 по Story Arc v0.2','pending']];
+const TODO=[['Кастинг','Лунатикът (сир Анселм) — следващ по реда на Wave 2','pending'],['ABS-HF-03','Дандоло — видеовалидация в продукцията','pending'],['ABS-UC-02','R01 и импорт в Character Atlas','pending'],['Voice','Аудиотестове → Voice Lock','pending'],['Wave 2','Лунатикът, Луи, Хлебарят, Старицата','pending'],['Drive','Качване на 4-те документа от 10.12','pending'],['S01E02','Сценарий на Серия 2 по Story Arc v0.2','pending']];
 $('todo').innerHTML=TODO.map(([i,t,s])=>`<li><span class="id">${esc(i)}</span><span>${esc(t)}<br>${st(s)}</span></li>`).join('');
 $('todo2').innerHTML=PEND.map(([i,t])=>`<li><span class="id">${esc(i)}</span><span>${esc(t)}</span></li>`).join('');
 
@@ -616,7 +616,7 @@ $('hepbtn').addEventListener('click',e=>{const b=e.target.closest('button');if(b
 $('hlink').addEventListener('click',()=>{setTimeout(()=>{const d=$('eps').querySelectorAll('details');d.forEach((x,i)=>x.open=i===pe-1);d[pe-1].scrollIntoView({block:'start'})},60)});
 setEp(1);
 }
-const FACES=[['ABS-HF-01','Калоян'],['ABS-HF-02','Балдуин'],['ABS-UC-01','Пазарната жена'],['ABS-UC-02','Зеленчуко&shy;продавачът'],['','Старицата'],['','Магаретарят'],['ABS-AN-01','Магарето · кандидат']];
+const FACES=[['ABS-HF-01','Калоян'],['ABS-HF-02','Балдуин'],['ABS-HF-03','Дандоло'],['ABS-UC-01','Пазарната жена'],['ABS-UC-02','Зеленчуко&shy;продавачът'],['','Старицата'],['','Магаретарят'],['ABS-AN-01','Магарето · кандидат']];
 $('faces').innerHTML=FACES.map(([id,n])=>id?`<a class="face" href="#atlas"><span class="fr"><img src="avatars/${id}.webp" alt=""></span><span>${n}</span></a>`:`<a class="face empty" href="#atlas"><span class="fr">?</span><span>${n}</span></a>`).join('');
 
 const P2='fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"';
@@ -626,7 +626,7 @@ horn:`<svg viewBox="0 0 48 48" ${P2}><path d="M6 20v8h6l14 10V10L12 20zM32 18c3 
 document.querySelectorAll('.ti').forEach(e=>{const m=e.innerHTML.match(/__ICO_(\w+)__/);if(m)e.innerHTML=BIG[m[1]]});
 document.querySelectorAll('.tile').forEach(t=>{t.innerHTML=t.innerHTML.replace('__ST_locked__',st('locked'))});
 $('s1locks').innerHTML=LOCKS.map(([n,s])=>s==='locked'||s==='approved'?st(s).replace(ST[s][1],n.replace(' Screenplay','').replace(' Direction','')):'').join('');
-$('callsheet').innerHTML=[['Кастинг','Енрико Дандоло — първа визуална посока'],['N-01','Сц. 17: камбаните → семантрон?'],['N-02','Сц. 9А EN: „foragers“'],['M01/M02','Конят на Калоян'],['Voice','Аудиотестове: Derry за градската общност'],['E04','Развръзката на Серия 4']].map(([i,t])=>`<li><span class="id">${esc(i)}</span> · ${esc(t)}</li>`).join('');
+$('callsheet').innerHTML=[['Кастинг','Лунатикът — следващ по реда на Wave 2'],['N-01','Сц. 17: камбаните → семантрон?'],['N-02','Сц. 9А EN: „foragers“'],['M01/M02','Конят на Калоян'],['Voice','Аудиотестове: Derry за градската общност'],['E04','Развръзката на Серия 4']].map(([i,t])=>`<li><span class="id">${esc(i)}</span> · ${esc(t)}</li>`).join('');
 const CM=[['HA-01','Хронология','<path d="M24 6v6M24 36v6M10 24a14 14 0 1 0 28 0 14 14 0 1 0-28 0M24 16v8l6 4"/>'],['HA-02','Архитектура','<path d="M6 42V22h6v-4h6v4h12v-4h6v4h6v20M6 30h36M20 42v-7a4 4 0 0 1 8 0v7"/>'],['HA-03','Облекло','<path d="M16 6l8 5 8-5 8 8-6 6v22H14V20l-6-6zM24 11v31"/>'],['HA-04','Обсада','<path d="M14 42l4-34h12l4 34M15 30h18M16 18h16M18 8l12 10M30 18L16 30"/>'],['HA-05','Бит','<circle cx="24" cy="26" r="13"/><path d="M15 22c4 4 14 4 18 0M24 13v26"/>'],['HA-06','Религия','<path d="M24 6v36M14 16h20M18 42h12"/>'],['HA-07','Титулатура','<path d="M8 34l4-18 8 8 4-12 4 12 8-8 4 18zM8 40h32"/>'],['HA-08','Преглед','<path d="M12 6h18l8 8v28H12zM30 6v8h8M18 28l4 4 8-9"/>']];
 $('canonmini').innerHTML=CM.map(([i,n,d])=>`<a href="#canon"><svg viewBox="0 0 48 48" ${P2}>${d}</svg><span class="id" style="font-size:11px">${i}</span><span>${n}</span></a>`).join('');
 
