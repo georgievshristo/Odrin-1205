@@ -293,6 +293,43 @@ main{margin:0 auto}
 .docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
 .docs a{display:grid;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);text-decoration:none}
 .docs a:hover{border-color:var(--gold)}
+.lib-top{display:grid;gap:14px;margin-bottom:18px}
+.lib-path{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
+.lib-path a{flex:0 0 auto;display:flex;gap:8px;align-items:center;min-height:44px;padding:6px 14px 6px 8px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font:600 15px "PT Sans",sans-serif}
+.lib-path a i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--bg);font:700 14px "PT Sans",sans-serif;font-style:normal}
+.lib-path a:hover{border-color:var(--gold)}
+.lib-q{width:100%;min-height:46px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font:16px "PT Sans",sans-serif}
+.lib-q:focus{outline:2px solid var(--gold);outline-offset:1px}
+.lib-g{margin:26px 0 10px;font:600 24px "Cormorant Garamond",serif;color:var(--gold);display:flex;align-items:baseline;gap:10px}
+.lib-g .src{font:14px "PT Sans",sans-serif}
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.dc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:80px;transition:border-color .3s,box-shadow .3s}
+.dc.flash{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.dc .fam{font:700 12px "PT Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--quiet)}
+.dc h4{margin:0;font:600 20px/1.2 "Source Serif 4",serif;overflow-wrap:anywhere}
+.dc h4 .id{font-size:13px;margin-left:6px;white-space:nowrap}
+.dc p{margin:0;font-size:15px;line-height:1.45}
+.dc .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.dc .warn{font-size:14px;color:var(--gold)}
+.dtag{display:flex;flex-wrap:wrap;gap:6px}
+.dtag a{font:600 13px "PT Sans",sans-serif;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--quiet);text-decoration:none}
+.dtag a:hover{color:var(--ink);border-color:var(--gold)}
+.dc .act{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:6px}
+.dc .act a.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;background:var(--panel2);border:1px solid var(--gold);color:var(--ink);text-decoration:none;font:700 14px "PT Sans",sans-serif}
+.only{font:600 13px "PT Sans",sans-serif;color:var(--quiet);padding:4px 10px;border:1px dashed var(--line);border-radius:8px}
+.dc details{border-top:1px solid var(--line);padding-top:8px}
+.dc summary{cursor:pointer;font:600 14px "PT Sans",sans-serif;color:var(--quiet);min-height:32px;display:flex;align-items:center}
+.vch{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}
+.vch li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px}
+.vch a{color:var(--ink)}
+.dlink{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.dlink a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-height:40px;padding:6px 12px;line-height:1.25;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);text-decoration:none;font:600 14px "PT Sans",sans-serif}
+.dlink a:hover{border-color:var(--gold)}
+.dlink a .st{font-size:12px}
+.nnd{display:block;font-size:13px;margin-top:3px}
+@media (max-width:600px){#libf{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}#libf button{flex:0 0 auto}}
+.lib-empty{padding:24px;text-align:center;color:var(--quiet)}
+
 .lb{max-width:96vw;max-height:94vh;width:auto;padding:0;background:#0d0c0a;border:1px solid var(--line);border-radius:8px}
 .lb::backdrop{background:rgba(0,0,0,.85)}
 .lb img{display:block;max-width:94vw;max-height:84vh;object-fit:contain;margin:0 auto}
@@ -374,7 +411,7 @@ main{margin:0 auto}
 <div class="bar"><div class="barin">
   <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav">Раздели ▾</button>
   <nav class="nav" id="nav" aria-label="Раздели">
-    <a href="#overview">Общ преглед</a><a href="#story">История</a><a href="#atlas">Атлас на персонажите</a><a href="#canon">Канон</a><a href="#visual">Визуални материали</a><a href="#next">Предстоящи задачи</a>
+    <a href="#overview">Общ преглед</a><a href="#story">История</a><a href="#atlas">Атлас на персонажите</a><a href="#canon">Канон</a><a href="#docs">Документи</a><a href="#visual">Визуални материали</a><a href="#next">Предстоящи задачи</a>
   </nav>
   <span class="foot">Данни към 13.12.2026</span>
 </div></div>
@@ -449,7 +486,20 @@ main{margin:0 auto}
     <div class="card"><h3>Исторически блокове</h3><div class="scroll"><table class="tbl stack"><thead><tr><th>ID</th><th>Предмет</th><th>Решение</th></tr></thead><tbody id="ha"></tbody></table></div></div>
     <div class="card"><h3>Допустими отклонения</h3><div class="scroll"><table class="tbl stack"><thead><tr><th>ID</th><th>Елемент</th><th>Основание</th></tr></thead><tbody id="hx"></tbody></table></div></div>
   </div>
+  <div class="card gap"><h3>Документите на канона</h3><div class="dlink" id="canondocs"></div></div>
   <div class="card gap"><h3>Несъответствия</h3><div class="scroll"><table class="tbl stack"><thead><tr><th>ID</th><th>Място</th><th>Описание</th><th>Статус</th></tr></thead><tbody id="nn"></tbody></table></div></div>
+</section>
+
+<section id="v-docs" class="view">
+  <div class="head"><span class="id">Документи</span><h2 id="libh"></h2></div>
+  <div class="rule"></div>
+  <div class="lib-top">
+    <div><div class="secT" style="margin:0 0 8px;font-size:18px">Започни оттук · за нов участник в стаята</div><nav class="lib-path" id="libpath" aria-label="Препоръчан ред за четене"></nav></div>
+    <input class="lib-q" id="libq" type="search" placeholder="Търси по заглавие, персонаж или тема" aria-label="Търсене в документите">
+    <div class="filters" id="libf" style="margin:0"></div>
+  </div>
+  <div id="lib"></div>
+  <p class="src gap">Текстовете живеят в Claude проекта „Одрин 1205 сценарий“, повечето имат копие в Drive. Hub-ът показва какво е всеки документ, докъде е стигнал и с какво е свързан.</p>
 </section>
 
 <section id="v-visual" class="view">
@@ -491,7 +541,7 @@ const EP=[['E01','Градът, който не е обсаден','locked','С�
 $('season').innerHTML=EP.map(([n,t,s,d])=>`<a class="ep" href="#story"><span class="id">ABS-S01${n}</span><b>${esc(t)}</b>${st(s)}<span class="src">${esc(d)}</span></a>`).join('');
 const PEND=[['N-01','Сц. 17: „чува камбаните“ → семантрон? Изисква v0.6'],['N-02','Сц. 9А EN: остава ли „foragers“?'],['M01/M02','Конят на Калоян: кой вариант'],['E04','Развръзката на Серия 4'],['ZIP','Съдбата на ZIP архивите след проверка']];
 $('pending').innerHTML=PEND.map(([i,t])=>`<li><span class="id">${esc(i)}</span><span>${esc(t)}</span></li>`).join('');
-const REC=[['12.12','Сир Анселм — Corrections v1.1 заключени'],['12.12','Сир Анселм (Лунатикът) — визията одобрена (G1); Integration Pack v1.0 проверен (SHA-256), импортът в атласа чака'],['11.12','ABS-HF-03 Енрико Дандоло — CHARACTER DEVELOPMENT COMPLETE; Integration Pack v1.0 интегриран в Character Atlas Wave 1 v0.5'],['10.12','Hub Visual v1.0 — стил и 4 портрета (ChatGPT)'],['10.12','ABS-UC-02 Зеленчукопродавачът — визията заключена'],['10.12','Props Atlas — работен регистър v0.1; ABS-PR-01 Зелевият индекс'],['10.12','Целият проект качен в Drive'],['09.12','Episode 1 Screenplay v0.5 — действащ'],['09.12','Historical Lock — одобрен'],['09.12','Language & Audio Direction v1.0']];
+const REC=[['13.12','Раздел „Документи“: 46 документа с версии, статуси и връзки към досиетата и сериите'],['13.12','Дандоло: слепотата се вижда (N-HF03-01, решение на създателя)'],['12.12','Сир Анселм — Corrections v1.1 заключени'],['12.12','Сир Анселм (Лунатикът) — визията одобрена (G1); Integration Pack v1.0 проверен (SHA-256), импортът в атласа чака'],['11.12','ABS-HF-03 Енрико Дандоло — CHARACTER DEVELOPMENT COMPLETE; Integration Pack v1.0 интегриран в Character Atlas Wave 1 v0.5'],['10.12','Hub Visual v1.0 — стил и 4 портрета (ChatGPT)'],['10.12','ABS-UC-02 Зеленчукопродавачът — визията заключена'],['10.12','Props Atlas — работен регистър v0.1; ABS-PR-01 Зелевият индекс'],['10.12','Целият проект качен в Drive'],['09.12','Episode 1 Screenplay v0.5 — действащ'],['09.12','Historical Lock — одобрен'],['09.12','Language & Audio Direction v1.0']];
 $('recent').innerHTML=REC.map(([w,t])=>`<li><span class="id">${esc(w)}</span><span>${esc(t)}</span></li>`).join('');
 
 const TH={'Нощният майстор':'#C2A264','Портата и ключовете':'#c9825f','Въпросът за камъка':'#A8BE98','Тунелът и дългът':'#91A7B8','Речта на Балдуин':'#d9c38a','Четвъртата стена':'#F1E7D5'};
@@ -597,9 +647,9 @@ const DOS={
  lock:'Integration Pack v1.0 · CHARACTER DEVELOPMENT COMPLETE · 11.12.2026',
  profile:['Много възрастен, сляп аристократ: тясно издължено лице, орлов нос, асиметрични изразителни вежди, бяла коса, поддържана бяла брада, достолепна осанка. Лека самодоволна полуусмивка, суха ирония, пресметлив ум.','Комедията идва от дипломатичното му спокойствие, премерените жестове и паузи, контраста с паникьосаните събеседници и това, че винаги пресмята политическите и икономическите последици. Слепотата не е поанта. Възраст 90–98 и ръст 176–180 см са художествени ориентири, не биографични данни.'],
  voice:'Спокойно, прецизно, без Derry. Слуша, преди да говори. Власт без излишни жестове.',
- body:'Бавно, премерено движение. Обръща се към звука; ориентира се с допир и бастун. При нужда го води придружител. Без проследяване с поглед — очите не „гледат“ обекти.',
+ body:'Бавно, премерено движение. Обръща се към звука; ориентира се с допир и бастун. При нужда го води придружител. Без проследяване с поглед — очите не „гледат“ обекти. Слепотата се вижда: полузатворени или бледи очи, както в одобрените листове (решение на създателя, 13.12.2026).',
  beat:['Наблюдение','Преценка','Манипулация','Решение','Задоволство'],
- notes:[['Приоритети','N01 води за облеклото, шапката, тъканите и реквизита. F01 — за силуета. W01 и P03 — за движението, не за костюма. P02 v1.0 — за мимиките, не за костюма.'],['Хералдика','Крилатият лъв и високата дожеска шапка са анахронизъм за 1205 и не се използват. Ранна ниска шапка, бордо и злато.'],['Реквизит','Пръстен с червен камък, кръгли флорални закопчалки, бастун с лъвска глава (художествен, не документиран).'],['Видео','Походка, бастун, стъпала, сядане и ставане — предстои проверка във видео.']],
+ notes:[['Очите','Слепотата трябва да е физически видима — полузатворени или бледи очи. Съзнателно отклонение от бележката на Вилардуен за „нормални очи“ (N-HF03-01, затворено 13.12.2026). Не е грим-ефект и не е поанта.'],['Приоритети','N01 води за облеклото, шапката, тъканите и реквизита. F01 — за силуета. W01 и P03 — за движението, не за костюма. P02 v1.0 — за мимиките, не за костюма.'],['Хералдика','Крилатият лъв и високата дожеска шапка са анахронизъм за 1205 и не се използват. Ранна ниска шапка, бордо и злато.'],['Реквизит','Пръстен с червен камък, кръгли флорални закопчалки, бастун с лъвска глава (художествен, не документиран).'],['Видео','Походка, бастун, стъпала, сядане и ставане — предстои проверка във видео.']],
  groups:[['Идентичност','wide',[['P01','Identity Portrait','v1.0','Водещ портрет.'],['VC05','Визуална идентичност и палитра','v1.1','Одобрена посока. Крилатият лъв тук е заменен от N01.'],['HC','Историческа корекция · общ лист','','Одобрена; коригира шапката и хералдиката.']]],
   ['Облекло','wide',[['N01','Владетелско облекло','v1.0','Водещо за костюма и регалиите.'],['F01','Цял ръст','v1.0','Водещо за силуета.']]],
   ['Игра и движение','wide',[['P02','Expression Sheet','v1.0','10 изражения; одобрен за мимики, не за костюм.'],['P02-11','Изражения · коригирано извлечение','v1.1','От одобрения коригиран атлас, 670×376.'],['P03','Performance Sheet','v1.1','При разминаване в костюма води N01.'],['W01','Ходене и физикалност','v1.0','Статична референция; видеото предстои.']]]],
@@ -607,7 +657,7 @@ const DOS={
  pers:{t:'W01 · Ходене и физикалност',items:[['01','Бавно ходене с бастун',''],['02','Ориентиране чрез звук и допир',''],['03','Изкачване на стъпала',''],['04','Слизане по стъпала',''],['05','Сядане в дожеския стол',''],['06','Ставане от стола',''],['07','С придружител',''],['08','Обръщане към глас',''],['09','Поза при преговори',''],['10','Тихо неподвижно присъствие','']]},
  contexts:[['Жестове (P03)','дипломатичен жест, стратегическо обмисляне, настойчив акцент, пресмятане на ползите, пренебрежително отхвърляне, тиха задоволеност'],['Взаимодействие','дипломатичен шепот, иронична реакция, демонстративно изслушване, аристократично отегчение']],
  scenes:'5, 9А, 14, 17, 18',
- hist:['VC05 v1.1 — визуална идентичност и палитра, одобрени.','Историческата корекция (шапка, тъкани, без крилат лъв) — одобрена.','P01, P02 v1.0, N01, F01, W01 v1.0 и P03 v1.1 — одобрени.','P02 v1.1 — прието извлечение от коригирания атлас. Три неуспешни опита за локална редакция на P02 са изключени.','R01 v1.0 — негенеративен обзор, приет.','11.12.2026 — CHARACTER DEVELOPMENT COMPLETE. Видео QA предстои.'],
+ hist:['VC05 v1.1 — визуална идентичност и палитра, одобрени.','Историческата корекция (шапка, тъкани, без крилат лъв) — одобрена.','P01, P02 v1.0, N01, F01, W01 v1.0 и P03 v1.1 — одобрени.','P02 v1.1 — прието извлечение от коригирания атлас. Три неуспешни опита за локална редакция на P02 са изключени.','R01 v1.0 — негенеративен обзор, приет.','11.12.2026 — CHARACTER DEVELOPMENT COMPLETE. Видео QA предстои.','Очите: слепотата се вижда (N-HF03-01) — решение на създателя, 13.12.2026.'],
  date:'11.12.2026',
  docs:[['README','18bNe3XECCNl4DC1WQ93aWccPOxYDMZnH'],['Character Canon BG/EN','169eVO3Vax5ZPWOaVsk2enuhsY5WisLeK'],['Integration Handoff','1lfLjJnjqKZ9GyyK7gEGvwsWULbRA0Rsr'],['Production Prompts EN','1e8zTRc9Lrpb8ttighJ6ynhYi_VqH_Bev'],['Manifest (SHA-256)','1Q5fT7xZ6zo68DdqOIZa-Sn2O4yJsP_t_'],['R01 Master Reference Sheet (14 MB)','1nBXerMrDzlIQylIj56M9_gnuUxNSnG0A']]},
 'ABS-CC-01':{dir:'CC-01',name:'Сир Анселм',en:'Sir Anselm · The Sleepwalker',tag:'The Sleeping Conqueror',
@@ -678,7 +728,7 @@ const drawDos=id=>{const d=DOS[id];const c=CH.find(x=>x[0]===id);const P=`dossie
  ${d.exps?`<section class="dos-sec" id="d-exp"><h3>Изражения · ${esc(d.exps.t)}</h3><div class="gal sq">${d.exps.items.map(([c2,t])=>gi(c2,t,d.exps.v,d.exps.src,'sq',true)).join('')}</div>${pershots}</section>`:''}
  ${play?`<section class="dos-sec" id="d-play"><h3>Игра и глас</h3><div class="cols">${play}</div></section>`:''}
  <section class="dos-sec" id="d-hist"><h3>История на одобренията</h3><ul class="hist">${d.hist.map(h=>`<li>${esc(h)}</li>`).join('')}</ul><p class="src" style="margin-top:10px">По документите на пакета, ${esc(d.date)}</p></section>
- <section class="dos-sec" id="d-docs"><h3>Документи в Drive</h3><div class="docs">${d.docs.map(([t,f])=>`<a href="${DRV}${f}/view" target="_blank" rel="noopener"><b>${esc(t)}</b><span class="src">Отваря се в Google Drive ↗</span></a>`).join('')}</div></section>`;
+ <section class="dos-sec" id="d-docs"><h3>Документи</h3><h4 style="font-size:20px;margin:0 0 10px">Сценарни и проверочни</h4><div class="dlink" style="margin:0 0 18px">${dlinks(docsFor(id))}</div><h4 style="font-size:20px;margin:0 0 10px">Пакетът в Drive</h4><div class="docs">${d.docs.map(([t,f])=>`<a href="${DRV}${f}/view" target="_blank" rel="noopener"><b>${esc(t)}</b><span class="src">Отваря се в Google Drive ↗</span></a>`).join('')}</div></section>`;
 };
 const CH=[
 ['ABS-HF-01','Калоян','hist','The Reluctant Voice of Reason','locked','pending','pack','Лек шотландски или северноанглийски (тест)','Не се появява в С1; ездачите на хълма → С2','Конят: M01 или M02 — нерешено.','ABS-HF-01'],
@@ -716,8 +766,109 @@ const HA=[['HA-01','Хронология и исторически личнос�
 $('ha').innerHTML=HA.map(r=>`<tr><td data-l="ID"><span class="id">${r[0]}</span></td><td data-l="Предмет">${esc(r[1])}</td><td data-l="Решение">${esc(r[2])}</td></tr>`).join('');
 const HX=[['01','Ранното присъствие на Дандоло','Сгъстяване с няколко дни'],['02','Церемонията с ключовете','Измислен церемониален акт'],['03','Огромната обсадна кула','Абсурдистка ескалация'],['04','Яйцата на Дандоло','Възможно, недоказано'],['05','Публичното ценово табло','Художествена реконструкция'],['06','Квасен и безквасен хляб','Комедийно пренасяне'],['07','Церемонията по посвещаване','Реконструкция на ритуала'],['08','Българска и английска реч','Езикова условност'],['09','Старицата за средновековното право','Псевдоакадемична сатира'],['10','Възрастта на Дандоло','Биографична несигурност']];
 $('hx').innerHTML=HX.map(r=>`<tr><td data-l="ID"><span class="id">HA-EX-${r[0]}</span></td><td data-l="Елемент">${esc(r[1])}</td><td data-l="Основание">${esc(r[2])}</td></tr>`).join('');
-const NN=[['N-01','Сц. 17, лагерът','„Чува камбаните“ остава след HA-06-C01','open'],['N-02','Сц. 9А, EN','„foragers“ непроменено; асиметрия БГ/EN','open'],['N-03','Бележка за арката','Редакционна промяна извън одобрения списък','minor'],['N-04','Historical Lock, р. 8','Побайтовото сравнение с v0.4 е извършено','closed']];
-$('nn').innerHTML=NN.map(r=>`<tr><td data-l="ID"><span class="id">${r[0]}</span></td><td data-l="Място">${esc(r[1])}</td><td data-l="Описание">${esc(r[2])}</td><td data-l="Статус">${st(r[3])}</td></tr>`).join('');
+const DG={story:'Сценарий и сезон',canon:'Канон и правила',mech:'Комедийни механизми',cast:'Персонажи и реквизит',proc:'Производство и Hub',wr:"Writers' Room"};
+const FAM=[
+['arc','story','Сезонната арка'],['sp','story','Сценарий на Серия 1'],['pass','story','Комедиен и диалогов пас'],
+['clock','canon','Creative Screenplay Lock'],['hlock','canon','Historical Lock'],['lang','canon','Език и звук'],['crules','canon','Комедийни правила'],
+['fww','mech','Четвъртата стена'],['otw','mech','Въпросът за камъка'],['nc','mech','Нощният майстор'],['rs','mech','Обърнатата обсада'],['res','mech','Резервен архив'],
+['cp','cast','Профили за кастинг · Wave 2'],['uc2c','cast','Проверка ABS-UC-02'],['anc','cast','Проверки на сир Анселм'],['props','cast','Props Atlas'],
+['cur','proc','Актуални версии'],['trk','proc','Master Production Tracker'],['sync','proc','Синхронизации'],['hub','proc','Production Hub'],['meth','proc','Методология и достъп'],
+['wr','wr',"Сесии на Writers' Room"]];
+// [key, fam, title, version, status, date, summary, tags, driveId, current]
+const DOCS=[
+['arc2','arc','Season I Story Arc','v0.2','working','09.12','Четирите серии с основните линии: ключовете, Нощният майстор, Обърнатата обсада, Тунелът и Дългът, планът на Калоян, речта на Балдуин. Развръзката на Серия 4 е отворена.',['E01','E02','E03','E04'],'1aZ8yniDVFcvuBvg1qdWm_Uid9pW-T-jC',1],
+['arc1','arc','Season I Story Arc','v0.1','archive','08.12','Първата сезонна арка. Пази се без промяна.',[],'1nrgeRXagntq3G4l9Jt81pWfwafFzl3Jp',0],
+['sp5','sp','Episode 1 Screenplay','v0.5','locked','09.12','„Градът, който не е обсаден“: 20 сцени, БГ и EN диалог. Минимална историческа ревизия на v0.4 (HA-06-C01, HA-07-C01).',['E01','ABS-HF-02','ABS-HF-03','ABS-UC-01','ABS-UC-02','ABS-CC-01','ABS-UC-03'],'1EyRC3eriNfm9OGpJ1ghphKGHef7rayFX',1],
+['sp4','sp','Episode 1 Screenplay','v0.4','archive','09.12','Основа на Creative Screenplay Lock.',[],'1hPyZTTMIYmfSi40bsMqRarJpOQTBjskX',0],
+['sp3','sp','Episode 1 Screenplay','v0.3','archive','09.12','История.',[],'',0],
+['sp2','sp','Episode 1 Screenplay','v0.2','archive','08.12','История.',[],'',0],
+['sp1','sp','Episode 1 Screenplay','v0.1','archive','08.12','Първа чернова.',[],'',0],
+['pass1','pass','Episode 1 Comedy and Dialogue Pass','v0.1','archive','08.12','Комедийният и диалоговият пас върху Серия 1. Историческите въпроси от Част 5 са поети от Historical Lock.',['E01'],'1Ex1y54SyyoKlJMy6RArk_CJzMgh3hPcN',1],
+['clock','clock','Episode 1 – Creative Screenplay Lock','','locked','09.12','Заключва творческите решения на Серия 1. Допълнение 2 посочва v0.5 като действаща версия.',['E01'],'14XSE0JSbs__w1qwp2NTMn3sjxnsGvBod',1],
+['hlock','hlock','Episode 1 – Historical Lock','','approved','09.12','Историческият одит на сценарно ниво: HA-01–HA-08 и регистърът на допустимите отклонения HA-EX-01–HA-EX-10.',['E01','ABS-HF-02','ABS-HF-03','ABS-PR-01'],'1Y_SDFR5RwytbQLkq3tVYZADtMALLjZMH',1],
+['lang','lang','ABS – Language and Audio Direction','v1.0','approved','09.12','Един английски оригинал с BG субтитри. Derry за града, отделни регистри за владетелите. Narrative Graphics и Historical Captions като отделни слоеве. Пет мастера.',['E01','ABS-HF-01','ABS-HF-02','ABS-HF-03','ABS-UC-01','ABS-UC-02','ABS-CC-01'],'12t5-Q_gWxnhushvoXQj_g07br5n3pIdV',1],
+['crules','crules','Comedy Rules','v0.1','partial','09.12','Шегите имат различна природа. Четири типа повтарящи се шеги: визуална ескалация, интелектуално завръщане, прекъсване и предмет, който сменя значението си. Раздел 1 е одобрен.',[],'1T-fVbqJ-L194e5M2PCDcLQBc-DqmWj1B',1],
+['fwwA','fww','Fourth Wall Workshop v2 – Addendum A (Language)','A','approved','09.12','Езиковата адаптация на четвъртата стена. При противоречие с v2 важи това допълнение. Зеленчукопродавачът минава за кратко на български.',['ABS-UC-02','ABS-HF-03','ABS-HF-02'],'1MeAR9BlvaO97h6caIACMVaJl1BBsPbmB',1],
+['fww2','fww','Fourth Wall Workshop','v2','working','08.12','Механизмите на четвъртата стена: Дандоло чува камерата, надписите, които персонажите оспорват, Старицата и монтажа. Раздел 4 е заменен от Addendum A.',['ABS-HF-03','ABS-UC-03'],'1lLpdYCOULlkImY_TbTo8jnAo77evvFSX',0],
+['fww1','fww','Fourth Wall Workshop','v1','archive','08.12','Първата работилница. Заменена от v2.',[],'',0],
+['otwD','otw','The Over-the-Wall Question – Directorial Notes','','approved','09.12','Режисьорски бележки за мастер Ремигий и въпроса „…А докато лети?“. Въпросът остава нерешен.',['E01'],'1cNCn2EIWiV2mHTdcCfgKFrne9lLLYTTG',1],
+['otwA','otw','The Over-the-Wall Question – Creative Approval','','approved','09.12','Одобрението на механизма от създателя.',[],'1Ug0_sf6qrSh8qiW93JBUlzybQvR4nUMR',0],
+['otwP','otw','The Over-the-Wall Question – Proposal','','archive','09.12','Първоначалното предложение.',[],'18q_-2dJRWKgo8_t9Z89rlGmRyw69v3n7',0],
+['ncA2','nc','Night Craftsman – Escalation Addendum','v0.2','working','09.12','Как ремонтите на Лунатика ескалират през сезона. §5: не е сантиментален герой, не е саботьор, насън ръцете не са протегнати. Развръзката в Серия 4 е отворена.',['ABS-CC-01','E01','E02','E03','E04'],'1IiA0FUzQwTmwAjG6f1FyXNMZB1NG_Z3p',1],
+['ncA1','nc','Night Craftsman – Escalation Addendum','v0.1','archive','09.12','Първа ескалация.',[],'1XwlAUeWdbdTW5p_TLZHQkk7SMZynOs3f',0],
+['ncP','nc','Sleepwalker – Night Craftsman Proposal','','archive','09.12','Предложението: рицар, който насън поправя града. Бележка N-AN02: „дебелите пръсти“ в Серия 4 стават „дълги кокалести“.',['ABS-CC-01'],'1RG6m_sT575pwDTRXNv3pg5oDHVntLgGg',0],
+['rs1','rs','Reverse Siege – Development Notes','v0.1','working','09.12','Трите канала от лагера към града, растящата кула над разпадащия се лагер, погрешното подозрение към сапьорите, платнището на инженера.',['E02','E03','E04','ABS-CC-01'],'1d4-HYIe0zOvK85hDO7DQwICtWzt7xCi2',1],
+['res','res','Reserve Archive','','archive','08.12','Отпадналите идеи, пазени за бъдещи серии и сезони.',[],'1t1NrUBzfBxyqHg5Kl6dTEwdqCrJLG-pT',1],
+['cp21','cp','Casting Profiles – Wave 2','v1.1','working','13.12','Профилите за кастинг, приведени към одобрените визии. Анселм е висок и кльощав. Слепотата на Дандоло се вижда (N-HF03-01). Следващ по ред е Луи дьо Блоа.',['ABS-UC-02','ABS-HF-03','ABS-CC-01','ABS-UC-03'],'113FI42X1QOlL2qoD-jk5ixtydSqiTFwk',1,'Копието в Drive е отпреди решението за очите. Актуалното е в Claude проекта.'],
+['cp20','cp','Casting Profiles – Wave 2','v1.0','archive','08.12','Първите сценарни профили за кастинга.',[],'166nh1yh7FYPr8aYuf46bA8W5HstXkZpQ',0],
+['uc2c','uc2c','ABS-UC-02 – Screenplay Compatibility Check','','closed','10.12','Проверка на Зеленчукопродавача срещу сценария: N-UC02-01 до 05 са решени като въпроси на декора и реквизита.',['ABS-UC-02','ABS-PR-01'],'1NnFaDMM1sNPYnKnZC1rHIwnmp57_e9bY',1],
+['anV','anc','Sir Anselm – Corrections v1.1 Verification','','closed','12.12','Корекциите v1.1 са проверени. Заключено от създателя на 12.12.',['ABS-CC-01'],'',1],
+['anI','anc','Sir Anselm – Integration Check','','closed','12.12','Сценарна съвместимост на Анселм: N-AN01–03, предложение за ID ABS-CC-01.',['ABS-CC-01'],'',0],
+['props','props','Props Atlas – Working Register','v0.1','working','10.12','ABS-PR-01 Зелевият индекс: дизайн и отворени уточнения. Регистрирани предмети: везната, ключовете, бронзовата тежест.',['ABS-PR-01','ABS-UC-01','ABS-UC-02','E01'],'1G0ilT7x0LP8Ae0FQx0tSL5F1S2w97hJH',1],
+['cur','cur','00 – Актуални версии','','approved','10.12','Кои версии са действащи. Копието в Drive е към 10.12; по-новото състояние е в този Hub.',[],'15GMCTBtVDYvhYs25T4UWqiZ-Xy9YPHOC',1],
+['trk3','trk','ABS Master Production Tracker Wave 1','r3','working','13.12','Производственият тракер на ChatGPT.',[],'1z6sf-4XOWE9ektfTCejTLeocWR4Wxn-E',1],
+['trk2','trk','ABS Master Production Tracker Wave 1','r2','archive','12.12','',[],'1ORqzHkikPGdpX0LHERh5rcWAQ3NIX8kw',0],
+['trk1','trk','ABS Master Production Tracker Wave 1','12.12','archive','12.12','',[],'1s8VAbZGHKiRhPAc8wEdSk2K3NTcPv8e4',0],
+['trk0','trk','ABS Master Production Tracker Wave 1','06.12','archive','06.12','',[],'1C8NuRFNajXfyOj4u1OUcpt8TNa0s4EcE',0],
+['tsync','sync','ABS – Tracker Synchronization Response','','closed','10.12','Отговорът на ChatGPT: статусите на ABS-UC-02, N-01 и N-02, петте статуса на файловете.',['ABS-UC-02'],'1Q8MlyW0jVbhHJhRnt7tOvj-l2SEGb4B5',1],
+['psync','sync','ABS – Project Synchronization','','closed','09.12','Синхронизация на документите след v0.5: N-01–N-04, препратки между документите.',['E01'],'1b5tUjYrqG_cbN9Z-tONcZi1iLj_rtRue',0],
+['arch','hub','Production Hub – Architecture Proposal','','archive','09.12','Първото предложение за Hub. На практика Hub-ът живее тук и на GitHub Pages.',[],'10KjpL0gDuPZzdKNgeqkIwaMMdk50xmQM',1],
+['media','hub','Media Inventory','','working','11.12','Опис на медийните файлове в Drive.',[],'1CfPjoYydvHGuQAJSJaDhZ4VAtp05S6W9',0],
+['meth','meth','METHODOLOGY – ChatGPT Art Director','чернова','draft','10.12','Методологията на арт директора, реконструирана от файловете. Чака отговорите на ChatGPT.',[],'1rj03t7wOH9whpYSguFmiLosTEs-3-3ow',1],
+['mprompt','meth','Methodology Extraction Prompt','v1','working','10.12','Промпт за извличане на методологията от всеки чат.',[],'1Q8i53AaW8h0Vy6sLhKfQxDEg1vT90_nf',0],
+['drive','meth','ChatGPT – Drive Access Instructions','v1','working','10.12','Правилата на ChatGPT за общата папка: само четене, „00 – Актуални версии“ първо.',[],'1vox0EEFy5tuBP_hrJ7xLeACWH3elK3np',0],
+['wr7','wr',"Writers' Room – Сесия 7",'','archive','08.12','',[],'',0],
+['wr6','wr',"Writers' Room – Сесия 6",'','archive','08.12','Макрорамката: вселената, Сезон I в четири серии, регистър на разминаванията между сценария и визията.',[],'',1],
+['wr5','wr',"Writers' Room – Сесия 5",'','archive','08.12','Сценарната разработка с корекциите на създателя: Калоян има добър план, четвъртата стена по-късно, последният кадър е на Одрин.',[],'1EzGZGThQBoOECaDW9k86DlMtpzfQWizR',0],
+['wr4','wr',"Writers' Room – Сесия 4",'','archive','08.12','',[],'',0],
+['wr3','wr',"Writers' Room – Сесия 3",'','archive','08.12','',[],'',0],
+['wr2','wr',"Writers' Room – Сесия 2",'','archive','07.12','',[],'',0],
+['wr1','wr',"Writers' Room – Сесия 1",'','archive','07.12','Първата мозъчна атака: пет сюжетни линии, Зелевият индекс, речта на Балдуин, рамката „Фалшивият Балдуин“.',[],'',0]];
+const PATH=['cur','arc2','sp5','clock','hlock','lang','crules','fwwA','cp21'];
+
+const DK=Object.fromEntries(DOCS.map(d=>[d[0],d]));
+const CHN=Object.fromEntries(CH.filter(c=>c[0]!=='—').map(c=>[c[0],c[1].replace(/\u00AD/g,'')]));
+const TAGN={E01:'Серия 1',E02:'Серия 2',E03:'Серия 3',E04:'Серия 4','ABS-PR-01':'Зелевият индекс'};
+const tagName=t=>TAGN[t]||(CHN[t]||t);
+const tagHref=t=>/^E0/.test(t)?'#story':DOS[t]?'#dossier/'+t:'#atlas';
+const dlinks=keys=>keys.map(k=>{const d=DK[k];return `<a href="#docs/${k}">${esc(d[2].replace('Episode 1 – ','').replace('ABS – ',''))}${d[3]?' <span class="id">'+esc(d[3])+'</span>':''} ${st(d[4])}</a>`}).join('');
+const docsFor=t=>DOCS.filter(d=>d[9]&&d[7].includes(t)).map(d=>d[0]);
+const NN=[['N-01','Сц. 17, лагерът','„Чува камбаните“ остава след HA-06-C01','open','tsync'],['N-02','Сц. 9А, EN','„foragers“ непроменено; асиметрия БГ/EN','open','tsync'],['N-AN02','Night Craftsman, Серия 4','„Дебелите пръсти“ → „дълги кокалести“; нанася се с развръзката','open','ncP'],['N-HF03-01','Дандоло, очите','Слепотата се вижда: решение на създателя, 13.12','closed','cp21'],['N-AN01','Анселм, телосложение','Висок и кльощав по G1; Wave 2 v1.1','closed','cp21'],['N-03','Бележка за арката','Редакционна промяна извън одобрения списък','minor','psync'],['N-04','Historical Lock, р. 8','Побайтовото сравнение с v0.4 е извършено','closed','psync']];
+$('nn').innerHTML=NN.map(r=>`<tr><td data-l="ID"><span class="id">${r[0]}</span></td><td data-l="Място">${esc(r[1])}${r[4]?`<a class="nnd" href="#docs/${r[4]}">${esc(FAM.find(f=>f[0]===DK[r[4]][1])[2])} →</a>`:''}</td><td data-l="Описание">${esc(r[2])}</td><td data-l="Статус">${st(r[3])}</td></tr>`).join('');
+let lf='all',lq='';
+const LF={all:'Всички',live:'Действащи',...DG,archive:'Архив'};
+const drawLib=()=>{
+ const live=DOCS.filter(d=>d[4]!=='archive').length;
+ $('libh').textContent=`${DOCS.length} документа · ${live} действащи · ${DOCS.length-live} в архив`;
+ $('libf').innerHTML=Object.entries(LF).map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${k===lf}">${n}</button>`).join('');
+ const q=lq.trim().toLowerCase();
+ const hit=d=>!q||[d[2],d[3],d[6],FAM.find(f=>f[0]===d[1])[2],...d[7].map(tagName)].join(' ').toLowerCase().includes(q);
+ let out='';
+ Object.entries(DG).forEach(([g,gn])=>{
+  if(!['all','live','archive',g].includes(lf))return;
+  const cards=FAM.filter(f=>f[1]===g).map(([fk,,fn])=>{
+   const ds=DOCS.filter(d=>d[1]===fk);
+   const head=ds.find(d=>d[9])||ds[0];
+   if(lf==='live'&&head[4]==='archive')return '';
+   if(lf==='archive'&&!ds.some(d=>d[4]==='archive'))return '';
+   if(!ds.some(hit))return '';
+   const rest=ds.filter(d=>d!==head);
+   const tags=head[7].length?`<div class="dtag">${head[7].map(t=>`<a href="${tagHref(t)}">${esc(tagName(t))}</a>`).join('')}</div>`:'';
+   const act=head[8]?`<a class="btn" href="${DRV}${head[8]}/view" target="_blank" rel="noopener">Отвори в Drive ↗</a>`:`<span class="only">Само в Claude проекта</span>`;
+   const chain=rest.length?`<details${lf==='archive'?' open':''}><summary>${fk==='wr'?'Още '+rest.length+' сесии':fk==='sync'||fk==='hub'||fk==='meth'||fk==='anc'||fk==='otw'?'Свързани: '+rest.length:'Предишни версии: '+rest.length}</summary><ul class="vch">${rest.map(d=>`<li id="doc-${d[0]}">${d[8]?`<a href="${DRV}${d[8]}/view" target="_blank" rel="noopener">${esc(d[2])}${d[3]?' '+esc(d[3]):''}</a>`:`<span>${esc(d[2])}${d[3]?' '+esc(d[3]):''}</span>`} ${st(d[4])}<span class="src">${esc(d[5])}${d[8]?'':' · само в Claude'}</span>${d[6]?`<span class="src" style="flex-basis:100%">${esc(d[6])}</span>`:''}</li>`).join('')}</ul></details>`:'';
+   return `<article class="dc" id="doc-${head[0]}"><span class="fam">${esc(fn)}</span><h4>${esc(head[2])}${head[3]?`<span class="id">${esc(head[3])}</span>`:''}</h4><div class="meta">${st(head[4])}<span class="src">${esc(head[5])}.2026</span></div><p>${esc(head[6]||'Работна сесия.')}</p>${head[10]?`<p class="warn">${esc(head[10])}</p>`:''}${tags}<div class="act">${act}</div>${chain}</article>`;
+  }).join('');
+  if(cards)out+=`<h3 class="lib-g">${esc(gn)}</h3><div class="lib">${cards}</div>`;
+ });
+ $('lib').innerHTML=out||'<div class="lib-empty">Няма документ с това име или тема.</div>';
+};
+$('libpath').innerHTML=PATH.map((k,i)=>`<a href="#docs/${k}"><i>${i+1}</i>${esc(DK[k][2].replace('Episode 1 – ','').replace('ABS – ','').replace(' – Addendum A (Language)',' · Addendum A'))}</a>`).join('');
+$('libf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){lf=b.dataset.k;drawLib()}});
+$('libq').addEventListener('input',e=>{lq=e.target.value;drawLib()});
+drawLib();
+$('canondocs').innerHTML=dlinks(['hlock','clock','lang','crules','fwwA','fww2','cur']);
+const flashDoc=k=>{lf='all';lq='';$('libq').value='';drawLib();const el=$('doc-'+k);if(!el)return;const card=el.closest('.dc');const det=el.closest('details');if(det)det.open=true;setTimeout(()=>{el.scrollIntoView({behavior:'smooth',block:'center'});card.classList.add('flash');setTimeout(()=>card.classList.remove('flash'),1800)},60)};
+
 
 const PK=[['ABS-HF-01','Калоян','Integration Pack v1.0','9 актива · R01 v1.0 чернова','locked'],['ABS-HF-02','Балдуин','Integration Pack v1.0','15 актива + 8 изражения (EXP) · манифест със SHA-256','locked'],['ABS-UC-01','Пазарната жена','Integration Pack v1.0','Оригинали, I01 одобрен и заключен','locked'],['ABS-UC-02','Зеленчукопродавачът','Integration Pack v1.0','P01 Identity Lock · R01 и импорт в атласа чакат','locked'],['ABS-HF-03','Енрико Дандоло','Integration Pack v1.0','11 PNG + документация · интегриран в Wave 1 v0.5 · N01 v1.0 води за костюма и регалиите · видеовалидация в продукцията','locked'],['—','Сир Анселм (Лунатикът)','Integration Pack v1.0','v1.0 + Corrections v1.1 (заключени 12.12) · SHA-256 на одобрените проверени · импортът в атласа чака · ID ABS-CC-01','locked',''],['ABS-PR-01','Зелевият индекс','Props · REF v1.0','Реквизитът от сц. 16 · Props Atlas v0.1','approved',''],['ATLAS','Character Atlas','Master Wave 1 v0.5','Действащият атлас (HTML), 11.12.2026 · интегриран Дандоло','approved','']];
 $('packs').innerHTML=PK.map(([id,n,k,d,s,img])=>`<div class="pack"><div class="row">${img===''?'':`<img src="avatars/${id}.webp" alt="">`}<div><span class="id">${esc(id)}</span><h3>${esc(n)}</h3></div></div><span class="src">${esc(k)}</span>${st(s)}<span>${esc(d)}</span></div>`).join('')+
@@ -744,7 +895,7 @@ const SYN=[
  'Историческата битка. Империите си отиват, градът остава.',
  'Битката при Одрин на фрагменти: куманите отстъпват, Луи тръгва след тях, Балдуин тръгва след Луи, пехотата стои. Балдуин е пленен, Дандоло води нощното отстъпление, а Зеленчукопродавачът се прибира през празния лагер и тунела, без парите си. По пътя за Търново Балдуин най-после казва речта си докрай.',
  'Старицата шие ново знаме, поглежда в обектива и се обръща към града. Последният кадър е Одрин.','Церемонията с ключовете (Калоян заключва портата, която врагът е поправил) е работна версия; развръзката чака твоето решение.']];
-$('eps').innerHTML=SYN.map(([n,t,s,d,lg,b,f,w],i)=>`<details${i===0?' open':''}><summary><span class="num" aria-hidden="true">${['I','II','III','IV'][i]}</span><b>${esc(t)}<br><span class="id">ABS-S01${n}</span></b><span class="chev" aria-hidden="true">▸</span></summary><div class="body">${st(s)}<p class="log">${esc(lg)}</p><p>${esc(b)}</p><p><span class="src">Финал:</span> ${esc(f)}</p>${w?`<p class="work">${esc(w)}</p>`:''}<span class="src">Източник: ${esc(d==='Сценарий v0.5'?'Screenplay v0.5, Story Arc v0.2':'Season I Story Arc v0.2')}</span></div></details>`).join('');
+$('eps').innerHTML=SYN.map(([n,t,s,d,lg,b,f,w],i)=>`<details${i===0?' open':''}><summary><span class="num" aria-hidden="true">${['I','II','III','IV'][i]}</span><b>${esc(t)}<br><span class="id">ABS-S01${n}</span></b><span class="chev" aria-hidden="true">▸</span></summary><div class="body">${st(s)}<p class="log">${esc(lg)}</p><p>${esc(b)}</p><p><span class="src">Финал:</span> ${esc(f)}</p>${w?`<p class="work">${esc(w)}</p>`:''}<div class="dlink">${dlinks(docsFor(n))}</div></div></details>`).join('');
 
 // панорамата: повтарящият се общ кадър
 {const W=960,H=380,G=318;let a='';
@@ -802,14 +953,14 @@ $('canonmini').innerHTML=CM.map(([i,n,d])=>`<a href="#canon"><svg viewBox="0 0 4
 
 document.querySelector('#dos').addEventListener('click',e=>{const a=e.target.closest('.dos-nav a');if(a){e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})}});
 
-const VIEWS=['overview','story','atlas','canon','visual','next'];
+const VIEWS=['overview','story','atlas','canon','docs','visual','next'];
 const nav=$('nav'),menu=$('menu');
 menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
-const route=()=>{const h=location.hash.slice(1);const did=h.startsWith('dossier/')?h.slice(8):null;const v=did&&DOS[did]?'dossier':VIEWS.includes(h)?h:'overview';
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1));const did=h.startsWith('dossier/')?h.slice(8):null;const dk=h.startsWith('docs/')?h.slice(5):null;const v=did&&DOS[did]?'dossier':dk&&DK[dk]?'docs':VIEWS.includes(h)?h:'overview';
  if(v==='dossier')drawDos(did);
  [...VIEWS,'dossier'].forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  nav.querySelectorAll('a').forEach(a=>{if(a.getAttribute('href')==='#'+(v==='dossier'?'atlas':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- nav.classList.remove('open');menu.setAttribute('aria-expanded','false');if(v==='dossier'){const m=document.querySelector('main');window.scrollTo(0,m.offsetTop-50)}else window.scrollTo(0,0);};
+ nav.classList.remove('open');menu.setAttribute('aria-expanded','false');if(v==='dossier'){const m=document.querySelector('main');window.scrollTo(0,m.offsetTop-50)}else if(dk)flashDoc(dk);else window.scrollTo(0,0);};
 addEventListener('hashchange',route);route();
 }
 </script>
